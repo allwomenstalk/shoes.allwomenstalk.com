@@ -1,9 +1,9 @@
 ---
 title: "Why Joana Sandals Are More Than Just a Fashion Statement..."
-description: "The Charm of Joana Suede Sandals; Walk with Confidence; Embrace Versatility; The Story Behind the Brand; Why Choose Castañer?; More ..."
+description: "The Charm of Joana Suede Sandals; Walk with Confidence; Embrace Versatility; The Story Behind the Brand; Why Choose Castañer?"
 url: "https://shoes.allwomenstalk.com/castaner-joana-sandals/"
 category: "shoes"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # Why Joana Sandals Are More Than Just a Fashion Statement...

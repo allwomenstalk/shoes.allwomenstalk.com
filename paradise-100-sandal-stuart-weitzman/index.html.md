@@ -1,9 +1,9 @@
 ---
 title: "What Makes Paradise 100 Sandals So Unique?"
-description: "The Story Behind the Paradise 100 Sandal; A Closer Look at Craftsmanship; Style Tips for Your Paradise 100 Sandals; Join the Conversation; More ..."
+description: "The Story Behind the Paradise 100 Sandal; A Closer Look at Craftsmanship; Style Tips for Your Paradise 100 Sandals; Join the Conversation"
 url: "https://shoes.allwomenstalk.com/paradise-100-sandal-stuart-weitzman/"
 category: "shoes"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # What Makes Paradise 100 Sandals So Unique?

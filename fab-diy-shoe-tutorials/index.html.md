@@ -1,9 +1,9 @@
 ---
 title: "9 Fab DIY Shoe Tutorials ..."
-description: "DIY Sparkle and Glitter Shoes; DIY Spiked Heels; DIY Valentino-Inspired Lace Heels; DIY Crystal Heels; DIY Ombre Sneakers; More ..."
+description: "DIY Sparkle and Glitter Shoes; DIY Spiked Heels; DIY Valentino-Inspired Lace Heels; DIY Crystal Heels; DIY Ombre Sneakers"
 url: "https://shoes.allwomenstalk.com/fab-diy-shoe-tutorials/"
 category: "shoes"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # 9 Fab DIY Shoe Tutorials ...
@@ -49,15 +49,15 @@ These are 9 of the most fabulous footwear tutorials on YouTube today. Which ones
 
 ## Related Posts
 
-- [bleach print](https://diy.allwomenstalk.com/brilliant-diy-bleach-printing-projects/)
-- [crafts to do with your boyfriend](https://diy.allwomenstalk.com/cute-and-creative-confetti-crafts/)
-- [hoodie picture ideas](https://diy.allwomenstalk.com/fantastic-diy-hoodie-craft-projects/)
-- [aztec art projects](https://diy.allwomenstalk.com/amazing-aztec-inspired-craft-projects/)
 - [new york themed room decor](https://diy.allwomenstalk.com/awesome-nyc-inspired-diy-projects/)
-- [how to make mouse pads](https://lifestyle.allwomenstalk.com/easy-diy-mouse-pads/)
 - [felt craft projects](https://diy.allwomenstalk.com/fantastic-felt-ball-craft-projects/)
-- [hot air balloon with paper](https://diy.allwomenstalk.com/incredibly-adorable-hot-air-balloon-craft-projects/)
+- [bleach print](https://diy.allwomenstalk.com/brilliant-diy-bleach-printing-projects/)
+- [aztec art projects](https://diy.allwomenstalk.com/amazing-aztec-inspired-craft-projects/)
+- [hoodie picture ideas](https://diy.allwomenstalk.com/fantastic-diy-hoodie-craft-projects/)
+- [crafts to do with your boyfriend](https://diy.allwomenstalk.com/cute-and-creative-confetti-crafts/)
+- [how to make mouse pads](https://lifestyle.allwomenstalk.com/easy-diy-mouse-pads/)
 - [diy autumn wreaths](https://diy.allwomenstalk.com/fantastic-diy-fall-wreaths/)
+- [hot air balloon with paper](https://diy.allwomenstalk.com/incredibly-adorable-hot-air-balloon-craft-projects/)
 - [ecouterre](https://diy.allwomenstalk.com/utterly-impressive-diy-projects-to-make-a-bag/)
 - [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
 - [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)

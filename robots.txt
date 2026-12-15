@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://shoes.allwomenstalk.com/sitemap.xml

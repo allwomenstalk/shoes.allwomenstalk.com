@@ -1,9 +1,9 @@
 ---
 title: "13 Fabulous Red Viktor & Rolf Platform Shoes ..."
-description: "#1; #2; #3; #4; #5; More ..."
+description: "#1; #2; #3; #4; #5"
 url: "https://shoes.allwomenstalk.com/fabulous-red-viktor-rolf-platform-shoes/"
 category: "shoes"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # 13 Fabulous Red Viktor & Rolf Platform Shoes ...
@@ -40,13 +40,13 @@ last_updated: "2026-09-02"
 
 - [9 Stylish Black Brian Atwood Pump Shoes ...](https://shoes.allwomenstalk.com/stylish-black-brian-atwood-pump-shoes/)
 - [nina ricci shoes](https://shoes.allwomenstalk.com/chic-green-nina-ricci-platform-shoes/)
-- [oscar de la renta girls shoes](https://shoes.allwomenstalk.com/beautiful-purple-oscar-de-la-renta-high-heels/)
 - [4 Fabulous Green Nina Ricci Pump Shoes ...](https://shoes.allwomenstalk.com/fabulous-green-nina-ricci-pump-shoes/)
-- [7 Beautiful Black Christian Louboutin Sandals ...](https://shoes.allwomenstalk.com/beautiful-black-christian-louboutin-sandals/)
 - [le stylo smoky bottomless](https://shoes.allwomenstalk.com/fabulous-metallic-brian-atwood-pump-shoes/)
+- [4 Gorgeous Green Tila March Platform Shoes ...](https://shoes.allwomenstalk.com/gorgeous-green-tila-march-platform-shoes/)
+- [oscar de la renta girls shoes](https://shoes.allwomenstalk.com/beautiful-purple-oscar-de-la-renta-high-heels/)
 - [riche stylo primped and](https://shoes.allwomenstalk.com/fabulous-black-balenciaga-sandals/)
 - [8 Brilliant Brogues ...](https://shoes.allwomenstalk.com/brilliant-brogues/)
-- [4 Gorgeous Green Tila March Platform Shoes ...](https://shoes.allwomenstalk.com/gorgeous-green-tila-march-platform-shoes/)
+- [7 Beautiful Black Christian Louboutin Sandals ...](https://shoes.allwomenstalk.com/beautiful-black-christian-louboutin-sandals/)
 - [15 Glamorous Beige Alexandre Birman Sandals ...](https://shoes.allwomenstalk.com/glamorous-beige-alexandre-birman-sandals/)
 - [12 Stylish Metallic Viktor & Rolf High Heels ...](https://shoes.allwomenstalk.com/stylish-metallic-viktor-rolf-high-heels/)
 - [7 Beautiful Green Viktor & Rolf High Heels ...](https://shoes.allwomenstalk.com/beautiful-green-viktor-rolf-high-heels/)
