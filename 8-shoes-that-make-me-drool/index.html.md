@@ -3,7 +3,7 @@ title: "8 Shoes That Make Me Drool ..."
 description: "Isola Della Berry/Black Mary Janes; Suedette Platform Knee High Boots; Poetic License Apple Pie Mary Jane Pumps; Amadeus Metallic Heels"
 url: "https://shoes.allwomenstalk.com/8-shoes-that-make-me-drool/"
 category: "shoes"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 8 Shoes That Make Me Drool ...
@@ -70,16 +70,16 @@ The only problem I have is that, when I find shoes that make me drool, I want to
 
 ## Related Posts
 
-- [loreal color riche le stylo eye glistening](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
-- [poetic justice shoes](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
-- [loafers preppy](https://shoes.allwomenstalk.com/preppy-loafers/)
-- [8 Fab Studded Shoes ...](https://shoes.allwomenstalk.com/fab-studded-shoes/)
-- [7 Shoes to Wear in Warm Weather ...](https://shoes.allwomenstalk.com/shoes-to-wear-in-warm-weather/)
-- [8 Cute Shoes by Born ...](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
-- [lucky penny shoes](https://shoes.allwomenstalk.com/pretty-sandals-by-lucky-penny/)
 - [7 Glitter-Finish Shoes ...](https://shoes.allwomenstalk.com/7-glitter-finish-shoes/)
-- [girly sneakers](https://shoes.allwomenstalk.com/sweet-girly-sneakers/)
+- [lucky penny shoes](https://shoes.allwomenstalk.com/pretty-sandals-by-lucky-penny/)
 - [studded shoes flats](https://shoes.allwomenstalk.com/studded-flat-shoes/)
+- [8 Fab Studded Shoes ...](https://shoes.allwomenstalk.com/fab-studded-shoes/)
+- [poetic justice shoes](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
+- [loreal color riche le stylo eye glistening](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
+- [7 Shoes to Wear in Warm Weather ...](https://shoes.allwomenstalk.com/shoes-to-wear-in-warm-weather/)
+- [loafers preppy](https://shoes.allwomenstalk.com/preppy-loafers/)
+- [8 Cute Shoes by Born ...](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
+- [girly sneakers](https://shoes.allwomenstalk.com/sweet-girly-sneakers/)
 - [8 Gorgeous Shoes by Seychelles ...](https://shoes.allwomenstalk.com/8-gorgeous-shoes-by-seychelles/)
 - [8 Hot High Heels That Make Me Think of Spring ...](https://shoes.allwomenstalk.com/8-hot-high-heels-that-make-me-think-of-spring/)
 
