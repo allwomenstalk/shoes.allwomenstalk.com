@@ -1,12 +1,12 @@
 ---
-title: "8 Elegant Emerald Shoes ..."
-description: "Bobby Leather Lace-up Shoe; Kate Spade New York 'Licorice Too' Pump; The Frankie Pump in Suede; Klub Nico Women's RennaBootie; Nova Flat"
+title: "8 Elegant Emerald Shoes"
+description: "Forget those tired black pumps and booties, 'cause with emerald shoes on your feet, you’ll look as elegant as the ladies of Oz’s Emerald City."
 url: "https://shoes.allwomenstalk.com/elegant-emerald-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 Elegant Emerald Shoes ...
+# 8 Elegant Emerald Shoes
 
 Forget those tired black pumps and booties, 'cause with emerald shoes on your feet, you’ll look as elegant as the ladies of Oz’s Emerald City. And with respected color forecaster Pantone calling this “lively, radiant, lush green” the official shade of 2013, you’ll feel oh-so-trendy, too! Get inspired by these 8 gorgeous pairs of emerald shoes.
 
@@ -62,18 +62,18 @@ These are 8 of the most flirty, fun, and fabulous emerald shoes on the ‘Net! W
 
 ## Related Posts
 
-- [8 Classy Kitten Heels ...](https://shoes.allwomenstalk.com/classy-kitten-heels/)
+- [8 Classy Kitten Heels](https://shoes.allwomenstalk.com/classy-kitten-heels/)
 - [fun chunky heels](https://shoes.allwomenstalk.com/cool-chunky-heels/)
-- [8 Marvelous Metallic Pumps ...](https://shoes.allwomenstalk.com/marvelous-metallic-pumps/)
-- [bridal sandals red colour](https://wedding.allwomenstalk.com/4-beautiful-red-bridal-shoes-inspired-by-the-charity-wedding/)
+- [8 Marvelous Metallic Pumps](https://shoes.allwomenstalk.com/marvelous-metallic-pumps/)
 - [loreal paris color stylo smoky paradise](https://shoes.allwomenstalk.com/hot-red-diego-dolcini-high-heels/)
-- [fendi high heels](https://shoes.allwomenstalk.com/gorgeous-metallic-fendi-high-heels/)
+- [10 Stylish Red Pierre Hardy Sandals](https://shoes.allwomenstalk.com/stylish-red-pierre-hardy-sandals/)
+- [4 Glamorous Metallic Aperlaï High Heels](https://shoes.allwomenstalk.com/glamorous-metallic-aperlai-high-heels/)
+- [bridal sandals red colour](https://wedding.allwomenstalk.com/4-beautiful-red-bridal-shoes-inspired-by-the-charity-wedding/)
 - [paris riche le stylo silver](https://shoes.allwomenstalk.com/chic-metallic-oscar-de-la-renta-high-heels/)
-- [10 Stylish Red Pierre Hardy Sandals ...](https://shoes.allwomenstalk.com/stylish-red-pierre-hardy-sandals/)
-- [4 Glamorous Metallic Aperlaï High Heels ...](https://shoes.allwomenstalk.com/glamorous-metallic-aperlai-high-heels/)
+- [fendi high heels](https://shoes.allwomenstalk.com/gorgeous-metallic-fendi-high-heels/)
 - [brian atwood heels](https://shoes.allwomenstalk.com/gorgeous-green-brian-atwood-high-heels/)
-- [8 Fab Shoes to Get Married in ...](https://wedding.allwomenstalk.com/8-fab-shoes-to-get-married-in/)
-- [8 Fabulous Green Marni High Heels ...](https://shoes.allwomenstalk.com/fabulous-green-marni-high-heels/)
+- [8 Fab Shoes to Get Married in](https://wedding.allwomenstalk.com/8-fab-shoes-to-get-married-in/)
+- [8 Fabulous Green Marni High Heels](https://shoes.allwomenstalk.com/fabulous-green-marni-high-heels/)
 
 ## Site Information
 

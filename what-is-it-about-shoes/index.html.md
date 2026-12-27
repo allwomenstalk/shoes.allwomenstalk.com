@@ -1,12 +1,12 @@
 ---
-title: "Put on Your Red Shoes and Dance the Blues ..."
-description: "“Put on Your Red Shoes and Dance the Blues” --- David Bowie Wow! Two great colors in one set of phenomenal lyrics – across what might very well be the most…"
+title: "Put on Your Red Shoes and Dance the Blues"
+description: "“Put on Your Red Shoes and Dance the Blues” --- David Bowie Wow!"
 url: "https://shoes.allwomenstalk.com/what-is-it-about-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Put on Your Red Shoes and Dance the Blues ...
+# Put on Your Red Shoes and Dance the Blues
 
 “Put on Your Red Shoes and Dance the Blues” --- David Bowie
 
@@ -38,18 +38,18 @@ Now, as in all product categories, the Internet rules. The $39.95 Shoedazzle exa
 
 ## Related Posts
 
-- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
-- [ed sheeran outfit inspo](https://music.allwomenstalk.com/review-of-ed-sheeran-concert-in-mumbai/)
-- [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
 - [soft easy listening music](https://music.allwomenstalk.com/easy-listening-playlist/)
-- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
 - [lzzy hale high heels](https://music.allwomenstalk.com/goddesses-of-rock/)
-- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
 - [heartbreaks song](https://music.allwomenstalk.com/rock-songs-for-every-stage-of-a-breakup/)
-- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
+- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
+- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
 - [christmas songs nostalgic](https://music.allwomenstalk.com/christmas-songs-from-your-childhood/)
-- [4 Wedding Shoes to Fit Your Mood ...](https://wedding.allwomenstalk.com/4-wedding-shoes-to-fit-your-mood/)
-- [How to Find Your One True Love ...](https://allwomenstalk.com/how-to-find-your-one-true-love/)
+- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
+- [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
+- [ed sheeran outfit inspo](https://music.allwomenstalk.com/review-of-ed-sheeran-concert-in-mumbai/)
+- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
+- [4 Wedding Shoes to Fit Your Mood](https://wedding.allwomenstalk.com/4-wedding-shoes-to-fit-your-mood/)
+- [How to Find Your One True Love](https://allwomenstalk.com/how-to-find-your-one-true-love/)
 
 ## Site Information
 

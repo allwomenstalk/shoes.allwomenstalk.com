@@ -1,12 +1,12 @@
 ---
-title: "10 Glamorous Blue Pierre Hardy Platform Shoes ..."
-description: "#1; #2; #3; #4; #5"
+title: "10 Glamorous Blue Pierre Hardy Platform Shoes"
+description: "#1 #2 #3 #4 #5 #6 #7 #8 #9 #10"
 url: "https://shoes.allwomenstalk.com/glamorous-blue-pierre-hardy-platform-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2011-06-07"
 ---
 
-# 10 Glamorous Blue Pierre Hardy Platform Shoes ...
+# 10 Glamorous Blue Pierre Hardy Platform Shoes
 
 ## #1
 
@@ -50,18 +50,18 @@ last_updated: "2026-12-21"
 
 ## Related Posts
 
-- [17 Glamorous Black Jean-Michel Cazabat Boots and B...](https://shoes.allwomenstalk.com/glamorous-black-jean-michel-cazabat-boots-and-booties/)
+- [12 Fabulous Brown Nicholas Kirkwood Platform Shoes](https://shoes.allwomenstalk.com/fabulous-brown-nicholas-kirkwood-platform-shoes/)
+- [9 Gorgeous Brown Nina Ricci Platform Shoes](https://shoes.allwomenstalk.com/gorgeous-brown-nina-ricci-platform-shoes/)
+- [7 Chic Metallic Pierre Hardy Platform Shoes](https://shoes.allwomenstalk.com/chic-metallic-pierre-hardy-platform-shoes/)
+- [14 Beautiful Red Pierre Hardy High Heels](https://shoes.allwomenstalk.com/beautiful-red-pierre-hardy-high-heels/)
+- [9 Chic Black Nicholas Kirkwood Sandals](https://shoes.allwomenstalk.com/chic-black-nicholas-kirkwood-sandals/)
 - [paris riche le stylo bronzed taupe](https://shoes.allwomenstalk.com/chic-black-miu-miu-boots-and-booties/)
-- [12 Fabulous Brown Nicholas Kirkwood Platform Shoes...](https://shoes.allwomenstalk.com/fabulous-brown-nicholas-kirkwood-platform-shoes/)
-- [9 Gorgeous Brown Nina Ricci Platform Shoes ...](https://shoes.allwomenstalk.com/gorgeous-brown-nina-ricci-platform-shoes/)
-- [7 Chic Metallic Pierre Hardy Platform Shoes ...](https://shoes.allwomenstalk.com/chic-metallic-pierre-hardy-platform-shoes/)
-- [9 Fabulously Fashionable Velvet Shoes ...](https://shoes.allwomenstalk.com/fabulously-fashionable-velvet-shoes/)
+- [17 Glamorous Black Jean-Michel Cazabat Boots and Booties](https://shoes.allwomenstalk.com/glamorous-black-jean-michel-cazabat-boots-and-booties/)
+- [9 Fabulously Fashionable Velvet Shoes](https://shoes.allwomenstalk.com/fabulously-fashionable-velvet-shoes/)
 - [dkny platform shoes](https://shoes.allwomenstalk.com/beautiful-beige-dkny-platform-shoes/)
-- [14 Beautiful Red Pierre Hardy High Heels ...](https://shoes.allwomenstalk.com/beautiful-red-pierre-hardy-high-heels/)
-- [9 Chic Black Nicholas Kirkwood Sandals ...](https://shoes.allwomenstalk.com/chic-black-nicholas-kirkwood-sandals/)
 - [color riche le stylo smoky violet amour](https://shoes.allwomenstalk.com/gorgeous-black-yves-saint-laurent-wedges/)
-- [10 Fabulous Orange Pierre Hardy High Heels ...](https://shoes.allwomenstalk.com/fabulous-orange-pierre-hardy-high-heels/)
-- [6 Gorgeous Green Pierre Hardy High Heels ...](https://shoes.allwomenstalk.com/gorgeous-green-pierre-hardy-high-heels/)
+- [10 Fabulous Orange Pierre Hardy High Heels](https://shoes.allwomenstalk.com/fabulous-orange-pierre-hardy-high-heels/)
+- [6 Gorgeous Green Pierre Hardy High Heels](https://shoes.allwomenstalk.com/gorgeous-green-pierre-hardy-high-heels/)
 
 ## Site Information
 

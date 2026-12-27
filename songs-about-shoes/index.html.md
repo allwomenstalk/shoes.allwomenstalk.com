@@ -1,12 +1,12 @@
 ---
-title: "7 Songs about Shoes ..."
-description: "\"These Boots Are Made for Walkin'\" by Nancy Sinatra; \"Dancing Shoes\" by Arctic Monkeys, Green River Ordinance, and Gavin Degraw; \"New Shoes\" by Paolo Nutini"
+title: "7 Songs about Shoes"
+description: "If you're looking to add some fun songs to your super \"girly\" playlist, why not add some songs about shoes!"
 url: "https://shoes.allwomenstalk.com/songs-about-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2023-04-09"
 ---
 
-# 7 Songs about Shoes ...
+# 7 Songs about Shoes
 
 If you're looking to add some fun songs to your super "girly" playlist, why not add some songs about shoes! You may be surprised (I was) to know that there are a bunch of songs out there dedicated to shoes. So whether you have shoes on the brain, or really want to spice up your girl's day playlist, here are 7 songs about shoes to add!
 
@@ -44,16 +44,16 @@ It's fun to have a bunch of songs on a playlist that have to do with a certain t
 
 - [how to make rain boots shiny again](https://shoes.allwomenstalk.com/steps-to-care-for-your-wellies-and-make-them-last/)
 - [stylish spring sandals](https://shoes.allwomenstalk.com/stylish-sandals-for-spring/)
-- [peep toe pumps](https://shoes.allwomenstalk.com/playful-peep-toe-pumps/)
-- [silver sparkle shoes](https://shoes.allwomenstalk.com/shiny-and-stylish-silver-shoes/)
-- [best street style shoes](https://streetstyle.allwomenstalk.com/great-street-style-shoes/)
 - [8 espadrilles](https://shoes.allwomenstalk.com/stylish-espadrilles-for-spring-and-summer/)
-- [quirky converse](https://shoes.allwomenstalk.com/cool-converse-sneakers/)
 - [justfabulous](https://shoes.allwomenstalk.com/cutest-platform-pumps-from-justfabulous/)
-- [boots for women under 200](https://fashion.allwomenstalk.com/ladies-boots-and-how-to-wear-them/)
+- [silver sparkle shoes](https://shoes.allwomenstalk.com/shiny-and-stylish-silver-shoes/)
+- [quirky converse](https://shoes.allwomenstalk.com/cool-converse-sneakers/)
 - [world famous shoes brand name](https://shoes.allwomenstalk.com/of-the-most-popular-shoe-brands-in-the-world/)
-- [7 Must Have Shoe Accessories ...](https://shoes.allwomenstalk.com/7-must-have-shoe-accessories/)
-- [7 Glitter-Finish Shoes ...](https://shoes.allwomenstalk.com/7-glitter-finish-shoes/)
+- [boots for women under 200](https://fashion.allwomenstalk.com/ladies-boots-and-how-to-wear-them/)
+- [peep toe pumps](https://shoes.allwomenstalk.com/playful-peep-toe-pumps/)
+- [best street style shoes](https://streetstyle.allwomenstalk.com/great-street-style-shoes/)
+- [7 Must Have Shoe Accessories](https://shoes.allwomenstalk.com/7-must-have-shoe-accessories/)
+- [7 Glitter-Finish Shoes](https://shoes.allwomenstalk.com/7-glitter-finish-shoes/)
 
 ## Site Information
 

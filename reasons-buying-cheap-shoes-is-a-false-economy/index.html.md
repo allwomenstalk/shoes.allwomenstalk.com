@@ -1,12 +1,12 @@
 ---
-title: "Understand How Buying Cheap Shoes is Actually a False Economy ..."
-description: "Uncomfortable; Damaging; Wear out Quickly; Non Eco Friendly; Good Shoes Last"
+title: "Understand How Buying Cheap Shoes is Actually a False Economy"
+description: "Do you realise that buying cheap shoes is a false economy? When you're on a budget or love a bargain, it's tempting to buy cheaper shoes."
 url: "https://shoes.allwomenstalk.com/reasons-buying-cheap-shoes-is-a-false-economy/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Understand How Buying Cheap Shoes is Actually a False Economy ...
+# Understand How Buying Cheap Shoes is Actually a False Economy
 
 Do you realise that buying cheap shoes is a false economy? When you're on a budget or love a bargain, it's tempting to buy cheaper shoes. But this may be a bad idea for your feet, and may not work out any cheaper in the long run. It can make more sense to buy a better pair of shoes, as these will last longer than a cheap pair that wear out in a few months. Here are some reasons why buying cheap shoes is a false economy …
 
@@ -42,18 +42,18 @@ You might reason that you're saving money by spending less on your footwear, but
 
 ## Related Posts
 
-- [cut down the internet](https://inspiration.allwomenstalk.com/ways-to-cut-down-the-time-you-spend-online/)
 - [how to handle shopping addiction](https://money.allwomenstalk.com/the-best-things-you-can-do-to-beat-a-mild-shopping-addiction/)
 - [shop like a pro](https://fashion.allwomenstalk.com/brilliant-ways-to-shop-like-a-pro/)
-- [ways to be generous without money](https://money.allwomenstalk.com/amazing-ways-to-be-generous-without-actually-spending-money/)
-- [how to have a cheap christmas](https://money.allwomenstalk.com/ways-to-spend-less-on-christmas-gifts-without-it-showing/)
-- [should i buy myself something expensive](https://money.allwomenstalk.com/ways-to-talk-yourself-out-of-buying-something-you-do-not-even-need-or-like/)
 - [christmas money saving tips](https://money.allwomenstalk.com/christmas-money-saving-tips-youll-be-glad-of/)
 - [how to save on homeowners insurance](https://money.allwomenstalk.com/ways-to-save-on-homeowners-insurance/)
-- [what are some tips you can use to avoid waste and ...](https://money.allwomenstalk.com/ways-youre-overspending-at-the-grocery-store/)
+- [ways to be generous without money](https://money.allwomenstalk.com/amazing-ways-to-be-generous-without-actually-spending-money/)
+- [what are some tips you can use to avoid waste and overspending at the grocery store?](https://money.allwomenstalk.com/ways-youre-overspending-at-the-grocery-store/)
+- [how to have a cheap christmas](https://money.allwomenstalk.com/ways-to-spend-less-on-christmas-gifts-without-it-showing/)
+- [cut down the internet](https://inspiration.allwomenstalk.com/ways-to-cut-down-the-time-you-spend-online/)
 - [shop your own wardrobe](https://fashion.allwomenstalk.com/ways-to-shop-your-own-closet-and-save-money/)
-- [7 Surprisingly Useful Tips to Frugal Shopping ...](https://money.allwomenstalk.com/surprisingly-useful-tips-to-frugal-shopping/)
-- [10 Ways to Reduce Your Spending While Shopping ...](https://money.allwomenstalk.com/ways-to-reduce-your-spending-while-shopping/)
+- [should i buy myself something expensive](https://money.allwomenstalk.com/ways-to-talk-yourself-out-of-buying-something-you-do-not-even-need-or-like/)
+- [7 Surprisingly Useful Tips to Frugal Shopping](https://money.allwomenstalk.com/surprisingly-useful-tips-to-frugal-shopping/)
+- [10 Ways to Reduce Your Spending While Shopping](https://money.allwomenstalk.com/ways-to-reduce-your-spending-while-shopping/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Pretty Disney Pumps ..."
-description: "Tangled Pumps; Peter Pan and Tinkerbell Pumps; Cinderella Pumps; The Little Mermaid Pumps; Ariel Pumps"
+title: "8 Pretty Disney Pumps"
+description: "If you’re known to watch “The Little Mermaid” on repeat, your toes will simply adore these Disney pumps."
 url: "https://shoes.allwomenstalk.com/pretty-disney-pumps/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-11-09"
 ---
 
-# 8 Pretty Disney Pumps ...
+# 8 Pretty Disney Pumps
 
 If you’re known to watch “The Little Mermaid” on repeat, your toes will simply adore these Disney pumps. Inspired by the classic flicks we grew up with, they’re perfectly whimsical yet still down-to-earth enough for a night out. Add a dose of magic to your shoe closet with a pair of these 8 pretty Disney pumps –Prince Charming not included.
 
@@ -62,18 +62,18 @@ These are eight of my favorite Disney pumps on the ‘Net! Which ones would you 
 
 ## Related Posts
 
-- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
-- [worst spinoffs](https://movies.allwomenstalk.com/worst-tv-spinoffs-of-all-time/)
-- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
 - [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
-- [house md character](https://movies.allwomenstalk.com/of-the-most-annoying-tv-characters/)
-- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
 - [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
-- [loreal paris riche stylo smoldering](https://movies.allwomenstalk.com/worst-series-finales/)
+- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
 - [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
+- [loreal paris riche stylo smoldering](https://movies.allwomenstalk.com/worst-series-finales/)
+- [worst spinoffs](https://movies.allwomenstalk.com/worst-tv-spinoffs-of-all-time/)
+- [house md character](https://movies.allwomenstalk.com/of-the-most-annoying-tv-characters/)
 - [best tv show friendships](https://movies.allwomenstalk.com/of-the-best-tv-friendships/)
-- [8 Cute, Sequined Ballet Flats ...](https://shoes.allwomenstalk.com/8-cute-sequined-ballet-flats/)
-- [8 Peep-Toe Pumps ...](https://shoes.allwomenstalk.com/8-peep-toe-pumps/)
+- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
+- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
+- [8 Cute, Sequined Ballet Flats](https://shoes.allwomenstalk.com/8-cute-sequined-ballet-flats/)
+- [8 Peep-Toe Pumps](https://shoes.allwomenstalk.com/8-peep-toe-pumps/)
 
 ## Site Information
 

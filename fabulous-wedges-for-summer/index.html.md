@@ -1,12 +1,12 @@
 ---
-title: "7 Fabulous Wedges for Summer 2012 ..."
-description: "Mulberry Patent Leather Wedge Sandals; Michael Kors Ariana Ostrich-Effect Leather Wedge Sandals; Proenza Schouler Leather and Cork Wedge Sandals"
+title: "7 Fabulous Wedges for Summer 2012"
+description: "If you don’t have your wedges for summer 2012 yet, my darling, what are you waiting for?"
 url: "https://shoes.allwomenstalk.com/fabulous-wedges-for-summer/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Fabulous Wedges for Summer 2012 ...
+# 7 Fabulous Wedges for Summer 2012
 
 If you don’t have your **wedges for summer 2012 yet, my** darling, what are you waiting for? All of the designers have them ready to wear, and they look fantastic with everything from wide-leg jeans to flirty skirts and midi-dresses. Not sure which wedges to want? I can help. I’ve scoured the web and found these, 7 fabulous wedges for summer 2012. Where to start? How about here…?
 
@@ -61,22 +61,20 @@ Ideal for dressing up or down, these wedges for summer 2012 may be my must-have 
 
 With so many wonderful **wedges for summer 2012, which** of these pairs is your own must-have? And how would you wear them? Or… is there another pair of wild wedges that’s caught your eye? Do tell!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/14397079)
-
 ## Related Posts
 
-- [how to choose shoes for a dress](https://shoes.allwomenstalk.com/tips-on-how-to-choose-the-perfect-shoes-for-a-dress/)
-- [7 Fabulous Pairs of Beach Flip Flops ...](https://shoes.allwomenstalk.com/fabulous-pairs-of-beach-flip-flops/)
-- [8 Tips for Choosing Athletic Shoes ...](https://shoes.allwomenstalk.com/tips-for-choosing-athletic-shoes/)
-- [classicpumps](https://shoes.allwomenstalk.com/classic-pumps-for-the-new-season/)
 - [old head shoes](https://fashion.allwomenstalk.com/ways-to-give-your-old-shoes-a-makeover/)
-- [8 Wonderful Tips for Beautiful, Sandal Ready Feet ...](https://beauty.allwomenstalk.com/wonderful-tips-for-beautiful-sandal-ready-feet/)
+- [8 Wonderful Tips for Beautiful, Sandal Ready Feet](https://beauty.allwomenstalk.com/wonderful-tips-for-beautiful-sandal-ready-feet/)
+- [8 Tips for Choosing Athletic Shoes](https://shoes.allwomenstalk.com/tips-for-choosing-athletic-shoes/)
+- [classicpumps](https://shoes.allwomenstalk.com/classic-pumps-for-the-new-season/)
+- [10 Reasons Shoes Are Better than Men](https://allwomenstalk.com/10-reasons-shoes-are-better-than-men/)
+- [9 Stylish Fashion Slippers](https://shoes.allwomenstalk.com/stylish-fashion-slippers/)
+- [7 Party Perfect Shoes under $100](https://shoes.allwomenstalk.com/party-perfect-shoes-under-100/)
+- [7 Fabulous Pairs of Beach Flip Flops](https://shoes.allwomenstalk.com/fabulous-pairs-of-beach-flip-flops/)
 - [affordable shoes for women](https://shoes.allwomenstalk.com/affordable-shoes-that-i-love/)
-- [7 Party Perfect Shoes under $100 ...](https://shoes.allwomenstalk.com/party-perfect-shoes-under-100/)
-- [9 Stylish Fashion Slippers ...](https://shoes.allwomenstalk.com/stylish-fashion-slippers/)
-- [10 Reasons Shoes Are Better than Men ...](https://allwomenstalk.com/10-reasons-shoes-are-better-than-men/)
-- [7 New Wedges I Love ...](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
-- [7 Heeled Sandals ...](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [how to choose shoes for a dress](https://shoes.allwomenstalk.com/tips-on-how-to-choose-the-perfect-shoes-for-a-dress/)
+- [7 New Wedges I Love](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
+- [7 Heeled Sandals](https://shoes.allwomenstalk.com/heeled-sandals/)
 
 ## Site Information
 

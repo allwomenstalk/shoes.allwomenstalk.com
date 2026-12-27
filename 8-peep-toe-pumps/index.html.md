@@ -1,12 +1,12 @@
 ---
-title: "8 Peep-Toe Pumps ..."
-description: "Topshop ‘Jaguar’ Suede Cross Peep-Toe Sandals; Topshop ‘Sally’ Grey Peep-Toe Mary Janes; Brian Atwood ‘Felini’ Suede Peep-Toe Pumps"
+title: "8 Peep-Toe Pumps"
+description: "The peep-toe is a classic shoe design. Much like the closed-toe pump, peep-toe pumps are a timeless wardrobe staple."
 url: "https://shoes.allwomenstalk.com/8-peep-toe-pumps/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Peep\-Toe Pumps ...
+# 8 Peep\-Toe Pumps
 
 The peep-toe is a classic shoe design. Much like the closed-toe pump, peep-toe pumps are a timeless wardrobe staple. Depending on the style, they can take you from casual to corporate to cocktail in no time at all. Below are just a few fantastic peep-toe pumps.
 
@@ -70,18 +70,18 @@ The range of peep-toe pumps available is seemingly endless. Which are your favou
 
 ## Related Posts
 
-- [how to soften the back of new trainers](https://shoes.allwomenstalk.com/7-easy-tricks-for-breaking-in-your-new-shoes/)
-- [stylo smoky amour](https://shoes.allwomenstalk.com/10-shoes-i-love-but-probably-couldnt-wear/)
-- [colorful wedge](https://shoes.allwomenstalk.com/colorful-wedges/)
-- [mila kunis flip flops](https://shoes.allwomenstalk.com/cute-flip-flops/)
-- [bow detail shoes](https://shoes.allwomenstalk.com/7-bow-detail-shoes/)
 - [espadrilles tennis shoes](https://shoes.allwomenstalk.com/7-pretty-espadrilles/)
-- [stylish boot](https://shoes.allwomenstalk.com/stylish-ankle-boots/)
-- [7 Heeled Sandals ...](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [stylo smoky amour](https://shoes.allwomenstalk.com/10-shoes-i-love-but-probably-couldnt-wear/)
+- [bow detail shoes](https://shoes.allwomenstalk.com/7-bow-detail-shoes/)
+- [mila kunis flip flops](https://shoes.allwomenstalk.com/cute-flip-flops/)
+- [colorful wedge](https://shoes.allwomenstalk.com/colorful-wedges/)
+- [7 Heeled Sandals](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [7 Things to Consider when Choosing Shoes](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
+- [how to soften the back of new trainers](https://shoes.allwomenstalk.com/7-easy-tricks-for-breaking-in-your-new-shoes/)
 - [are shoes accessories](https://shoes.allwomenstalk.com/7-must-have-shoe-accessories/)
-- [7 Things to Consider when Choosing Shoes ...](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
-- [8 Hot Miu Miu Heels ...](https://shoes.allwomenstalk.com/8-hot-miu-miu-heels/)
-- [8 Pretty Platform Shoes ...](https://shoes.allwomenstalk.com/pretty-platform-shoes/)
+- [stylish boot](https://shoes.allwomenstalk.com/stylish-ankle-boots/)
+- [8 Hot Miu Miu Heels](https://shoes.allwomenstalk.com/8-hot-miu-miu-heels/)
+- [8 Pretty Platform Shoes](https://shoes.allwomenstalk.com/pretty-platform-shoes/)
 
 ## Site Information
 

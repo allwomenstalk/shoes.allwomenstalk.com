@@ -1,12 +1,12 @@
 ---
-title: "8 Lace-up Shoes under $50 ..."
-description: "Forever21 Oxford Lace up Shoes; Modcloth in with the Gold Flat; Topshop Thimble Camel Washed Lace up Canvas Pumps; Topshop Valora Black Crochet Brogue"
+title: "8 Lace-up Shoes under $50"
+description: "Lace-up shoes are a trend that I always seem to gravitate towards."
 url: "https://shoes.allwomenstalk.com/8-lace-up-shoes-under-50/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Lace\-up Shoes under $50 ...
+# 8 Lace\-up Shoes under $50
 
 Lace-up shoes are a trend that I always seem to gravitate towards. I guess the most common image of a lace-up shoe is that of a sneaker, but there are many dressier options available. Think of brogues, oxford shoes, and lace-up heels. They’re all a great way of polishing off an outfit. Take a look at these lace-up shoes under $50.
 
@@ -71,17 +71,17 @@ With a bit of research, it’s easy to find a pair of lace-up shoes under $50. W
 ## Related Posts
 
 - [detailed shoes](https://shoes.allwomenstalk.com/9-cut-out-detail-shoes/)
-- [8 Hot High Heels That Make Me Think of Spring ...](https://shoes.allwomenstalk.com/8-hot-high-heels-that-make-me-think-of-spring/)
-- [8 Ankle Strap Shoes ...](https://shoes.allwomenstalk.com/ankle-strap-shoes/)
-- [7 Summer Sandals under $50 ...](https://shoes.allwomenstalk.com/7-summer-sandals-under-50/)
-- [flatforms shoes](https://shoes.allwomenstalk.com/flatform-shoes/)
-- [7 Steps to Walking in Killer Heels ...](https://shoes.allwomenstalk.com/7-steps-to-walking-in-killer-heels/)
-- [boots with studs](https://shoes.allwomenstalk.com/8-hottest-studded-boots/)
-- [7 Gorgeous Shoes by Chelsea Crew ...](https://shoes.allwomenstalk.com/gorgeous-shoes-by-chelsea-crew/)
-- [fabshoes](https://shoes.allwomenstalk.com/fab-shoes-with-fringe/)
+- [7 Summer Sandals under $50](https://shoes.allwomenstalk.com/7-summer-sandals-under-50/)
 - [shoes like irregular choice](https://shoes.allwomenstalk.com/8-irresistible-shoes-by-irregular-choice/)
-- [8 Cute Shoes by Born ...](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
-- [8 Stylish Suede Shoes ...](https://shoes.allwomenstalk.com/8-stylish-suede-shoes/)
+- [7 Steps to Walking in Killer Heels](https://shoes.allwomenstalk.com/7-steps-to-walking-in-killer-heels/)
+- [7 Gorgeous Shoes by Chelsea Crew](https://shoes.allwomenstalk.com/gorgeous-shoes-by-chelsea-crew/)
+- [fabshoes](https://shoes.allwomenstalk.com/fab-shoes-with-fringe/)
+- [8 Hot High Heels That Make Me Think of Spring](https://shoes.allwomenstalk.com/8-hot-high-heels-that-make-me-think-of-spring/)
+- [boots with studs](https://shoes.allwomenstalk.com/8-hottest-studded-boots/)
+- [flatforms shoes](https://shoes.allwomenstalk.com/flatform-shoes/)
+- [8 Ankle Strap Shoes](https://shoes.allwomenstalk.com/ankle-strap-shoes/)
+- [8 Cute Shoes by Born](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
+- [8 Stylish Suede Shoes](https://shoes.allwomenstalk.com/8-stylish-suede-shoes/)
 
 ## Site Information
 

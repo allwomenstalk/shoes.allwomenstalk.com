@@ -1,12 +1,12 @@
 ---
-title: "21 Gorgeously Glam Flats for Girls Who Don't like Heels ..."
-description: "Creature Presentation Flat; Live in the Momentum Flat; Tip Tap Toe Flat; Above and Beau Monde Flat; Face Your Cheers Flat"
+title: "21 Gorgeously Glam Flats for Girls Who Don't like Heels"
+description: "Was anyone else NOT surprised when Victoria Beckham announced she was done with heels? I mean, really."
 url: "https://shoes.allwomenstalk.com/gorgeous-flats-for-girls-who-dont-like-heels/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 21 Gorgeously Glam Flats for Girls Who Don't like Heels ...
+# 21 Gorgeously Glam Flats for Girls Who Don't like Heels
 
 Was anyone else NOT surprised when Victoria Beckham announced she was done with heels? I mean, really. They make your calves and bootie look great, but they're so uncomfortable! That's why I banned heels from my closet and embraced the joy, comfort, and cuteness of flats. There are so many stylish options, and none of them will hurt your feet. Here are a few of my fave flats.
 
@@ -159,18 +159,18 @@ For some reason, these remind me of dance shoes... and I love them!
 
 ## Related Posts
 
-- [high heels to flats](https://shoes.allwomenstalk.com/perfect-first-pair-of-heels-to-buy-for-girls-who-always-wear-flats/)
-- [zappos tuxedo shoes](https://shoes.allwomenstalk.com/hottest-white-shoes-its-okay-to-wear-now/)
-- [shoes 101](https://shoes.allwomenstalk.com/what-does-your-shoe-style-say-about-you/)
 - [best strappy sandals](https://shoes.allwomenstalk.com/strappy-summer-sandals-that-are-super-comfy/)
-- [cinderella flat shoes](https://shoes.allwomenstalk.com/cinderella-shoes-for-girls-who-are-going-to-the-ball/)
-- [big feet women](https://shoes.allwomenstalk.com/this-summers-sexiest-sandals-ever-for-girls-with-big-feet/)
 - [big feet beauty](https://shoes.allwomenstalk.com/beauties-with-big-feet-should-buy-these-stylish-shoes/)
 - [little girl high heel shoes](https://shoes.allwomenstalk.com/high-heels-for-short-girls-who-dont-want-to-fall-down/)
+- [shoes 101](https://shoes.allwomenstalk.com/what-does-your-shoe-style-say-about-you/)
+- [big feet women](https://shoes.allwomenstalk.com/this-summers-sexiest-sandals-ever-for-girls-with-big-feet/)
+- [high heels to flats](https://shoes.allwomenstalk.com/perfect-first-pair-of-heels-to-buy-for-girls-who-always-wear-flats/)
 - [fall designer shoes](https://shoes.allwomenstalk.com/these-are-the-must-have-shoe-styles-for-this-fall/)
+- [cinderella flat shoes](https://shoes.allwomenstalk.com/cinderella-shoes-for-girls-who-are-going-to-the-ball/)
+- [zappos tuxedo shoes](https://shoes.allwomenstalk.com/hottest-white-shoes-its-okay-to-wear-now/)
 - [christmas high heels](https://shoes.allwomenstalk.com/hottest-heels-to-wear-to-christmas-and-new-year-parties/)
-- [7 Glamorous Brown Tila March Flats ...](https://shoes.allwomenstalk.com/glamorous-brown-tila-march-flats/)
-- [6 Glamorous Black Stuart Weitzman Flats ...](https://shoes.allwomenstalk.com/glamorous-black-stuart-weitzman-flats/)
+- [7 Glamorous Brown Tila March Flats](https://shoes.allwomenstalk.com/glamorous-brown-tila-march-flats/)
+- [6 Glamorous Black Stuart Weitzman Flats](https://shoes.allwomenstalk.com/glamorous-black-stuart-weitzman-flats/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 New Wedges I Love ..."
-description: "Chinese Laundry \"Come Together\" Wedges; Poetic License \"Magical Sunset\" Wedges; Springtime Brunch Espadrille Wedges; The Leaves' Lyrics Grey Wedges"
+title: "7 New Wedges I Love"
+description: "Wedges are incredibly hot this spring, and it’ not hard to see why - they look fabulous with everything in your closet, from cropped jeans to short…"
 url: "https://shoes.allwomenstalk.com/7-new-wedges-i-love/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 7 New Wedges I Love ...
+# 7 New Wedges I Love
 
 Wedges are incredibly hot this spring, and it’ not hard to see why - they look fabulous with everything in your closet, from cropped jeans to short skirts and everything in between. They’re comfortable, too, so you’re going to want to wear them all the time! It seems like so many of my favorite labels are offering wedges, so I’m having a hard time restraining myself from buying far more wedges than any one girl should. Here are 7 new wedges I love.
 
@@ -61,18 +61,18 @@ Any of these wedges would make an ideal addition to your spring wardrobe… you�
 
 ## Related Posts
 
-- [8 Cute Shoes by Born ...](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
-- [adult t bar shoes](https://shoes.allwomenstalk.com/trendy-t-bar-shoes-a-fashionista-cant-do-without/)
+- [7 Shoes to Wear in Warm Weather](https://shoes.allwomenstalk.com/shoes-to-wear-in-warm-weather/)
+- [8 Fab Studded Shoes](https://shoes.allwomenstalk.com/fab-studded-shoes/)
 - [girly sneakers](https://shoes.allwomenstalk.com/sweet-girly-sneakers/)
-- [spine heels](https://shoes.allwomenstalk.com/daring-shoe-designs/)
+- [8 Cute Shoes by Born](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
 - [loafers preppy](https://shoes.allwomenstalk.com/preppy-loafers/)
-- [8 Adorably Lovely Shoes to Wear with Skinny Jeans ...](https://shoes.allwomenstalk.com/adorably-lovely-shoes-to-wear-with-skinny-jeans/)
-- [summer shoes flats](https://shoes.allwomenstalk.com/cute-summer-flat-shoes-youll-love/)
-- [8 Fab Studded Shoes ...](https://shoes.allwomenstalk.com/fab-studded-shoes/)
-- [7 Shoes to Wear in Warm Weather ...](https://shoes.allwomenstalk.com/shoes-to-wear-in-warm-weather/)
 - [studded shoes flats](https://shoes.allwomenstalk.com/studded-flat-shoes/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
-- [7 Fab Shoes with Fringe ...](https://shoes.allwomenstalk.com/fab-shoes-with-fringe/)
+- [8 Adorably Lovely Shoes to Wear with Skinny Jeans](https://shoes.allwomenstalk.com/adorably-lovely-shoes-to-wear-with-skinny-jeans/)
+- [adult t bar shoes](https://shoes.allwomenstalk.com/trendy-t-bar-shoes-a-fashionista-cant-do-without/)
+- [summer shoes flats](https://shoes.allwomenstalk.com/cute-summer-flat-shoes-youll-love/)
+- [spine heels](https://shoes.allwomenstalk.com/daring-shoe-designs/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [7 Fab Shoes with Fringe](https://shoes.allwomenstalk.com/fab-shoes-with-fringe/)
 
 ## Site Information
 

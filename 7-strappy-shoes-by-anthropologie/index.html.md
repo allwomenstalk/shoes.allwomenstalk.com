@@ -1,12 +1,12 @@
 ---
-title: "7 Strappy Shoes by Anthropologie ..."
-description: "Plaited Cayenne Sandals; Via Cardorna Wedges; Tancarville Heels; Bands & Buckles Flats; Wet Cement Sling-backs"
+title: "7 Strappy Shoes by Anthropologie"
+description: "Strappy shoes are very on-trend right now, and it’s no wonder why they’re sexy, sweet, or sizzling, sometimes a combination of all three."
 url: "https://shoes.allwomenstalk.com/7-strappy-shoes-by-anthropologie/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Strappy Shoes by Anthropologie ...
+# 7 Strappy Shoes by Anthropologie
 
 Strappy shoes are very on-trend right now, and it’s no wonder why they’re sexy, sweet, or sizzling, sometimes a combination of all three. If you’re on the hunt for a new pair of strappy shoes, keep reading, for I’ve compiled a list of some of the hottest from Anthropologie… and here they are!
 
@@ -63,18 +63,18 @@ With so many strappy shoes, and so many ways to wear them, it’s no wonder they
 
 ## Related Posts
 
-- [8 Glamorous White Donna Karan High Heels ...](https://shoes.allwomenstalk.com/glamorous-white-donna-karan-high-heels/)
+- [10 Beautiful Black Diego Dolcini Evening Shoes](https://shoes.allwomenstalk.com/beautiful-black-diego-dolcini-evening-shoes/)
+- [6 Gorgeous Brown Donna Karan Boots and Booties](https://shoes.allwomenstalk.com/gorgeous-brown-donna-karan-boots-and-booties/)
+- [4 Stylish Blue Pierre Hardy Wedges](https://shoes.allwomenstalk.com/stylish-blue-pierre-hardy-wedges/)
+- [4 Hot Brown Jimmy Choo Sandals](https://shoes.allwomenstalk.com/hot-brown-jimmy-choo-sandals/)
 - [paris le stylo always pearly pink](https://shoes.allwomenstalk.com/chic-camel-pierre-hardy-wedges/)
-- [4 Hot Brown Jimmy Choo Sandals ...](https://shoes.allwomenstalk.com/hot-brown-jimmy-choo-sandals/)
-- [6 Stylish Metallic DKNY Sandals ...](https://shoes.allwomenstalk.com/stylish-metallic-dkny-sandals/)
-- [4 Stylish Blue Pierre Hardy Wedges ...](https://shoes.allwomenstalk.com/stylish-blue-pierre-hardy-wedges/)
-- [6 Gorgeous Brown Donna Karan Boots and Booties ...](https://shoes.allwomenstalk.com/gorgeous-brown-donna-karan-boots-and-booties/)
-- [10 Beautiful Black Diego Dolcini Evening Shoes ...](https://shoes.allwomenstalk.com/beautiful-black-diego-dolcini-evening-shoes/)
 - [tila march](https://shoes.allwomenstalk.com/chic-gray-tila-march-sandals/)
+- [6 Stylish Metallic DKNY Sandals](https://shoes.allwomenstalk.com/stylish-metallic-dkny-sandals/)
+- [8 Glamorous White Donna Karan High Heels](https://shoes.allwomenstalk.com/glamorous-white-donna-karan-high-heels/)
 - [orange christian dior sandals](https://shoes.allwomenstalk.com/fabulous-orange-christian-dior-sandals/)
-- [4 Gorgeous Orange Michael Kors Sandals ...](https://shoes.allwomenstalk.com/gorgeous-orange-michael-kors-sandals/)
-- [7 Cute Shoes by Poetic License ...](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
-- [7 Pretty Espadrilles ...](https://shoes.allwomenstalk.com/7-pretty-espadrilles/)
+- [4 Gorgeous Orange Michael Kors Sandals](https://shoes.allwomenstalk.com/gorgeous-orange-michael-kors-sandals/)
+- [7 Cute Shoes by Poetic License](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
+- [7 Pretty Espadrilles](https://shoes.allwomenstalk.com/7-pretty-espadrilles/)
 
 ## Site Information
 

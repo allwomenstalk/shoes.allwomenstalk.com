@@ -1,12 +1,12 @@
 ---
-title: "8 Pretty Platform Shoes ..."
-description: "Miu Miu Satin Platform Pumps; Topshop Lois Suede Knot Detail Platform Sandals; Asos ‘Heist’ Bow Platform High Sandals; Modcloth ‘Whole Lot of Sole’ Heel"
+title: "8 Pretty Platform Shoes"
+description: "For me, platform shoes come under the category of ‘death defying’. There are some women, however, who pull off the look with complete ease."
 url: "https://shoes.allwomenstalk.com/pretty-platform-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Pretty Platform Shoes ...
+# 8 Pretty Platform Shoes
 
 For me, platform shoes come under the category of ‘death defying’. There are some women, however, who pull off the look with complete ease. While I may be too scared to wear them, I still enjoy browsing the latest styles. Below are a few pretty platform shoes that are currently on the market.
 
@@ -70,18 +70,18 @@ As you can see, there are a range of pretty platform shoes available. From chunk
 
 ## Related Posts
 
-- [5 Glamorous White Prada High Heels ...](https://shoes.allwomenstalk.com/glamorous-white-prada-high-heels/)
-- [5 Stylish Camel Viktor & Rolf High Heels ...](https://shoes.allwomenstalk.com/stylish-camel-viktor-rolf-high-heels/)
-- [4 Chic White Pierre Hardy Wedges ...](https://shoes.allwomenstalk.com/chic-white-pierre-hardy-wedges/)
-- [10 Fabulous White Balenciaga Sandals ...](https://shoes.allwomenstalk.com/fabulous-white-balenciaga-sandals/)
-- [13 Hot Green Fendi Sandals ...](https://shoes.allwomenstalk.com/hot-green-fendi-sandals/)
+- [13 Hot Green Fendi Sandals](https://shoes.allwomenstalk.com/hot-green-fendi-sandals/)
+- [4 Chic White Pierre Hardy Wedges](https://shoes.allwomenstalk.com/chic-white-pierre-hardy-wedges/)
+- [4 Hot White Nina Ricci High Heels](https://shoes.allwomenstalk.com/hot-white-nina-ricci-high-heels/)
+- [5 Glamorous White Prada High Heels](https://shoes.allwomenstalk.com/glamorous-white-prada-high-heels/)
 - [ralph lauren high heels](https://shoes.allwomenstalk.com/glamorous-white-ralph-lauren-high-heels/)
-- [4 Hot White Nina Ricci High Heels ...](https://shoes.allwomenstalk.com/hot-white-nina-ricci-high-heels/)
+- [10 Fabulous White Balenciaga Sandals](https://shoes.allwomenstalk.com/fabulous-white-balenciaga-sandals/)
 - [paris color stylo smoky eye glistening](https://shoes.allwomenstalk.com/beautiful-white-dkny-sandals/)
 - [aperla](https://shoes.allwomenstalk.com/stylish-beige-aperlai-platform-shoes/)
-- [5 Beautiful Gray Prada High Heels ...](https://shoes.allwomenstalk.com/beautiful-gray-prada-high-heels/)
-- [8 Wonderful Wooden Heeled Shoes ...](https://shoes.allwomenstalk.com/8-wonderful-wooden-heeled-shoes/)
-- [8 Sweet, Girly Sneakers ...](https://shoes.allwomenstalk.com/sweet-girly-sneakers/)
+- [5 Beautiful Gray Prada High Heels](https://shoes.allwomenstalk.com/beautiful-gray-prada-high-heels/)
+- [5 Stylish Camel Viktor & Rolf High Heels](https://shoes.allwomenstalk.com/stylish-camel-viktor-rolf-high-heels/)
+- [8 Wonderful Wooden Heeled Shoes](https://shoes.allwomenstalk.com/8-wonderful-wooden-heeled-shoes/)
+- [8 Sweet, Girly Sneakers](https://shoes.allwomenstalk.com/sweet-girly-sneakers/)
 
 ## Site Information
 

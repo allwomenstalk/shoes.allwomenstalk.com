@@ -1,12 +1,12 @@
 ---
-title: "8 Shoes That Make Me Drool ..."
-description: "Isola Della Berry/Black Mary Janes; Suedette Platform Knee High Boots; Poetic License Apple Pie Mary Jane Pumps; Amadeus Metallic Heels"
+title: "8 Shoes That Make Me Drool"
+description: "Do you know what I love? I love shoes."
 url: "https://shoes.allwomenstalk.com/8-shoes-that-make-me-drool/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Shoes That Make Me Drool ...
+# 8 Shoes That Make Me Drool
 
 Do you know what I love? I love shoes. I especially love shoes that make me have a reaction. I love shoes that are so awesome, I want them even though I wouldn't necessarily ever wear them. I classify this category as the shoes that make me drool, and I wanted to show you some examples of what I mean when I talk about footwear that can seriously make me salivate.
 
@@ -70,18 +70,18 @@ The only problem I have is that, when I find shoes that make me drool, I want to
 
 ## Related Posts
 
-- [7 Glitter-Finish Shoes ...](https://shoes.allwomenstalk.com/7-glitter-finish-shoes/)
-- [loreal color riche le stylo eye glistening](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
-- [studded shoes flats](https://shoes.allwomenstalk.com/studded-flat-shoes/)
-- [7 Shoes to Wear in Warm Weather ...](https://shoes.allwomenstalk.com/shoes-to-wear-in-warm-weather/)
-- [8 Fab Studded Shoes ...](https://shoes.allwomenstalk.com/fab-studded-shoes/)
-- [poetic justice shoes](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
+- [7 Glitter-Finish Shoes](https://shoes.allwomenstalk.com/7-glitter-finish-shoes/)
 - [lucky penny shoes](https://shoes.allwomenstalk.com/pretty-sandals-by-lucky-penny/)
-- [loafers preppy](https://shoes.allwomenstalk.com/preppy-loafers/)
+- [poetic justice shoes](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
+- [loreal color riche le stylo eye glistening](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
+- [7 Shoes to Wear in Warm Weather](https://shoes.allwomenstalk.com/shoes-to-wear-in-warm-weather/)
+- [8 Fab Studded Shoes](https://shoes.allwomenstalk.com/fab-studded-shoes/)
 - [girly sneakers](https://shoes.allwomenstalk.com/sweet-girly-sneakers/)
-- [8 Cute Shoes by Born ...](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
-- [8 Gorgeous Shoes by Seychelles ...](https://shoes.allwomenstalk.com/8-gorgeous-shoes-by-seychelles/)
-- [8 Hot High Heels That Make Me Think of Spring ...](https://shoes.allwomenstalk.com/8-hot-high-heels-that-make-me-think-of-spring/)
+- [8 Cute Shoes by Born](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
+- [loafers preppy](https://shoes.allwomenstalk.com/preppy-loafers/)
+- [studded shoes flats](https://shoes.allwomenstalk.com/studded-flat-shoes/)
+- [8 Gorgeous Shoes by Seychelles](https://shoes.allwomenstalk.com/8-gorgeous-shoes-by-seychelles/)
+- [8 Hot High Heels That Make Me Think of Spring](https://shoes.allwomenstalk.com/8-hot-high-heels-that-make-me-think-of-spring/)
 
 ## Site Information
 

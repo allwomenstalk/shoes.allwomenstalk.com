@@ -1,12 +1,12 @@
 ---
-title: "7 Comfy Shoes for College Students ..."
-description: "Nude Stretch Flats; Black Suede Booties; Leopard Print Loafers; Canvas Sneakers; Loafer Wedges"
+title: "7 Comfy Shoes for College Students"
+description: "If you’ve been running from morning classes to your internship to extracurriculars, it’s time to invest in comfy shoes."
 url: "https://shoes.allwomenstalk.com/comfy-shoes-for-college-students/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Comfy Shoes for College Students ...
+# 7 Comfy Shoes for College Students
 
 If you’ve been running from morning classes to your internship to extracurriculars, it’s time to invest in comfy shoes. From flats that won’t leave your feet sore and blistered to office-appropriate wedges, these 7 types of kicks have gotten me through college –pain-free!
 
@@ -56,18 +56,18 @@ These 7 types of comfy shoes will help you hit class in style. Which pairs do yo
 
 ## Related Posts
 
-- [best lbd](https://shoes.allwomenstalk.com/best-shoes-for-your-lbd/)
-- [cinderella shoes](https://shoes.allwomenstalk.com/cinderella-inspired-shoes/)
-- [black little mermaid shoes](https://shoes.allwomenstalk.com/little-mermaid-inspired-shoes/)
-- [fabulous flats](https://shoes.allwomenstalk.com/fabulous-flats-under-20/)
-- [shoes for new year's eve](https://shoes.allwomenstalk.com/sparkling-new-years-eve-shoes/)
 - [popular shoes for girls](https://shoes.allwomenstalk.com/best-workout-shoes-for-teenage-girls/)
-- [neon flats](https://shoes.allwomenstalk.com/funky-neon-flats/)
-- [sleeping beauty heels](https://shoes.allwomenstalk.com/sleeping-beauty-inspired-shoes/)
-- [high heels tips](https://shoes.allwomenstalk.com/superb-tips-on-wearing-high-heels/)
 - [how to clean dolce and gabbana shoes](https://shoes.allwomenstalk.com/care-tips-for-high-end-designer-shoes/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
-- [7 Fashionable Black Flat Shoes for Every Day ...](https://shoes.allwomenstalk.com/fashionable-black-flat-shoes-for-every-day/)
+- [high heels tips](https://shoes.allwomenstalk.com/superb-tips-on-wearing-high-heels/)
+- [shoes for new year's eve](https://shoes.allwomenstalk.com/sparkling-new-years-eve-shoes/)
+- [neon flats](https://shoes.allwomenstalk.com/funky-neon-flats/)
+- [black little mermaid shoes](https://shoes.allwomenstalk.com/little-mermaid-inspired-shoes/)
+- [cinderella shoes](https://shoes.allwomenstalk.com/cinderella-inspired-shoes/)
+- [best lbd](https://shoes.allwomenstalk.com/best-shoes-for-your-lbd/)
+- [sleeping beauty heels](https://shoes.allwomenstalk.com/sleeping-beauty-inspired-shoes/)
+- [fabulous flats](https://shoes.allwomenstalk.com/fabulous-flats-under-20/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [7 Fashionable Black Flat Shoes for Every Day](https://shoes.allwomenstalk.com/fashionable-black-flat-shoes-for-every-day/)
 
 ## Site Information
 

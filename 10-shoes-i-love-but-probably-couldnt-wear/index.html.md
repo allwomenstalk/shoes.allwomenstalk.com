@@ -1,12 +1,12 @@
 ---
-title: "10 Shoes I Love but Probably Couldn't Wear ..."
-description: "Alena 2 Sandals by GUESS; Inez Peep Toe Sandals with Applique Flowers by Report; Paige Sandals by Loeffler Randall"
+title: "10 Shoes I Love but Probably Couldn't Wear"
+description: "I adore shoes."
 url: "https://shoes.allwomenstalk.com/10-shoes-i-love-but-probably-couldnt-wear/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 10 Shoes I Love but Probably Couldn't Wear ...
+# 10 Shoes I Love but Probably Couldn't Wear
 
 I adore shoes. The problem is that I'm rather hobbit-sized and extraordinarily clumsy, so there are tons of shoes that just aren't practical for me, no matter how much I love them. I mostly have this problem with heels, naturally, but that doesn't stop me from salivating and having shoe-envy over a lot of them – like these 10 shoes I absolutely love but honestly probably couldn't ever wear.
 
@@ -82,18 +82,18 @@ Shoe envy is pretty terrible, but at least you can salivate over all kinds of di
 
 ## Related Posts
 
-- [stylish boot](https://shoes.allwomenstalk.com/stylish-ankle-boots/)
 - [bow detail shoes](https://shoes.allwomenstalk.com/7-bow-detail-shoes/)
-- [how to soften the back of new trainers](https://shoes.allwomenstalk.com/7-easy-tricks-for-breaking-in-your-new-shoes/)
-- [boots with a buckle](https://shoes.allwomenstalk.com/7-buckle-boots/)
-- [are shoes accessories](https://shoes.allwomenstalk.com/7-must-have-shoe-accessories/)
 - [mila kunis flip flops](https://shoes.allwomenstalk.com/cute-flip-flops/)
 - [colorful wedge](https://shoes.allwomenstalk.com/colorful-wedges/)
-- [7 Things to Consider when Choosing Shoes ...](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
-- [7 Heeled Sandals ...](https://shoes.allwomenstalk.com/heeled-sandals/)
-- [8 Perfect Bridal Flats ...](https://shoes.allwomenstalk.com/8-perfect-bridal-flats/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
-- [8 Shoes That Make Me Drool ...](https://shoes.allwomenstalk.com/8-shoes-that-make-me-drool/)
+- [7 Heeled Sandals](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [7 Things to Consider when Choosing Shoes](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
+- [how to soften the back of new trainers](https://shoes.allwomenstalk.com/7-easy-tricks-for-breaking-in-your-new-shoes/)
+- [are shoes accessories](https://shoes.allwomenstalk.com/7-must-have-shoe-accessories/)
+- [stylish boot](https://shoes.allwomenstalk.com/stylish-ankle-boots/)
+- [boots with a buckle](https://shoes.allwomenstalk.com/7-buckle-boots/)
+- [8 Perfect Bridal Flats](https://shoes.allwomenstalk.com/8-perfect-bridal-flats/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [8 Shoes That Make Me Drool](https://shoes.allwomenstalk.com/8-shoes-that-make-me-drool/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Well Heeled: Some of the Most Expensive Shoes in the World ..."
-description: "Harry Winston - Ruby Slippers; Stuart Weitzman – Tanzanite Heels; Air Jordan – Silver Shoes; Stuart Weitzman – Diamond Dream Stilettos"
+title: "Well Heeled: Some of the Most Expensive Shoes in the World"
+description: "Some of us lust after a pair of Louboutins. Others would choose Jimmy Choos."
 url: "https://shoes.allwomenstalk.com/well-heeled-some-of-the-most-expensive-shoes-in-the-world/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Well Heeled: Some of the Most Expensive Shoes in the World ...
+# Well Heeled: Some of the Most Expensive Shoes in the World
 
 Some of us lust after a pair of Louboutins. Others would choose Jimmy Choos. Maybe it’s Manolo Blahniks that make you mad with desire. But they remain objects of desire because few of us can afford to drop hundreds of dollars for glamorous designer shoes. So we either covet from afar or save until we can finally get our hands on a delicious pair. But would you spend more than $1 million on a pair of shoes? Be prepared for your socks to be blown off at some of the most expensive shoes in the world.
 
@@ -56,18 +56,18 @@ Incredible aren’t they? What’s the most you have paid for a pair of shoes?
 
 ## Related Posts
 
-- [gladiator sandals costume](https://shoes.allwomenstalk.com/ways-to-wear-gladiator-sandals-that-would-turn-russell-crowes-head/)
-- [cant walk in heels](https://shoes.allwomenstalk.com/cant-handle-heels-tips-to-make-walking-in-them-way-easier/)
-- [beach themed ankle bracelet](https://jewelry.allwomenstalk.com/show-your-toes-some-love-wear-some-of-these-bits-of-beach-jewelry-for-your-feet/)
-- [shoes to add height for amusement park](https://shoes.allwomenstalk.com/types-of-shoes-every-woman-needs-for-summer/)
-- [do white sneakers go with everything](https://fashion.allwomenstalk.com/fashion-trend-clean-white-sneakers-and-how-you-can-wear-them-with-pretty-much-everything/)
 - [prom shoes not heels](https://shoes.allwomenstalk.com/heels-to-wear-to-prom/)
+- [do white sneakers go with everything](https://fashion.allwomenstalk.com/fashion-trend-clean-white-sneakers-and-how-you-can-wear-them-with-pretty-much-everything/)
+- [cant walk in heels](https://shoes.allwomenstalk.com/cant-handle-heels-tips-to-make-walking-in-them-way-easier/)
+- [gladiator sandals costume](https://shoes.allwomenstalk.com/ways-to-wear-gladiator-sandals-that-would-turn-russell-crowes-head/)
 - [black summer sandal](https://shoes.allwomenstalk.com/pairs-of-black-summer-sandals-that-will-drop-your-jaw/)
-- [sweaty teen feet](https://beauty.allwomenstalk.com/keep-your-feet-free-from-stink-and-sweat/)
-- [bling flipflops](https://shoes.allwomenstalk.com/get-ready-for-some-bling-pairs-of-jeweled-flip-flops-to-wear-all-summer-long/)
 - [how to make sandals more comfortable](https://shoes.allwomenstalk.com/make-your-sandals-and-flip-flops-feel-comfy/)
-- [8 Wonderful Wooden Heeled Shoes ...](https://shoes.allwomenstalk.com/8-wonderful-wooden-heeled-shoes/)
-- [9 Jaw-Dropping Louboutin Shoes ...](https://shoes.allwomenstalk.com/jaw-dropping-louboutin-shoes/)
+- [shoes to add height for amusement park](https://shoes.allwomenstalk.com/types-of-shoes-every-woman-needs-for-summer/)
+- [bling flipflops](https://shoes.allwomenstalk.com/get-ready-for-some-bling-pairs-of-jeweled-flip-flops-to-wear-all-summer-long/)
+- [sweaty teen feet](https://beauty.allwomenstalk.com/keep-your-feet-free-from-stink-and-sweat/)
+- [beach themed ankle bracelet](https://jewelry.allwomenstalk.com/show-your-toes-some-love-wear-some-of-these-bits-of-beach-jewelry-for-your-feet/)
+- [8 Wonderful Wooden Heeled Shoes](https://shoes.allwomenstalk.com/8-wonderful-wooden-heeled-shoes/)
+- [9 Jaw-Dropping Louboutin Shoes](https://shoes.allwomenstalk.com/jaw-dropping-louboutin-shoes/)
 
 ## Site Information
 

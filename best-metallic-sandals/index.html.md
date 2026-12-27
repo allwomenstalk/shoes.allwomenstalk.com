@@ -1,12 +1,12 @@
 ---
-title: "13 Best Metallic Sandals ..."
-description: "Tabbie T-Strap Sandals; Belle by Sigerson Morrison Bobo 2; Sam Edelman Gigi Sandal; Cufff by Steve Madden; Nice by Joie"
+title: "13 Best Metallic Sandals"
+description: "What girl could go wrong with a pair of metallic sandals? They’re neutral so you can wear them with virtually anything in your wardrobe."
 url: "https://shoes.allwomenstalk.com/best-metallic-sandals/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 13 Best Metallic Sandals ...
+# 13 Best Metallic Sandals
 
 What girl could go wrong with a pair of metallic sandals? They’re neutral so you can wear them with virtually anything in your wardrobe. With so many pairs out there, it can be hard to decide which are worth the money. Here is a list of top-rated metallic sandals to choose from.
 
@@ -118,18 +118,18 @@ Metallics are considered a neutral by many fashion experts? Do you agree? Do you
 
 ## Related Posts
 
-- [manolo blahniks](https://shoes.allwomenstalk.com/expensive-but-beautiful-manolo-blahnik-shoes/)
+- [orsay leather jacket](https://shoes.allwomenstalk.com/best-dorsay-pumps/)
 - [lk bennett shilo shoes](https://shoes.allwomenstalk.com/best-nude-pumps/)
+- [manolo blahniks](https://shoes.allwomenstalk.com/expensive-but-beautiful-manolo-blahnik-shoes/)
+- [stuart weitzman bridal](https://shoes.allwomenstalk.com/elegant-bridal-and-evening-shoes-from-stuart-weitzman/)
 - [minnie slang](https://shoes.allwomenstalk.com/stunning-shoes-by-milly-j-designer-extraordinaire/)
 - [Lauren Ralph Lauren Jayel Pump](https://allwomenstalk.com/lauren-ralph-lauren-jayel-pump/)
-- [2 Die 4: Sergio Rossi Red Patent Booties ...](https://allwomenstalk.com/2-die-4-sergio-rossi-red-patent-booties/)
+- [2 Die 4: Nicholas Kirkwood Fluro Python Lace-up Sandals](https://allwomenstalk.com/2-die-4-nicholas-kirkwood-fluro-python-lace-up-sandals/)
 - [2 Die 4: Sergio Rossi Suede Boots](https://allwomenstalk.com/2-die-4-sergio-rossi-suede-boots/)
-- [stuart weitzman bridal](https://shoes.allwomenstalk.com/elegant-bridal-and-evening-shoes-from-stuart-weitzman/)
-- [orsay leather jacket](https://shoes.allwomenstalk.com/best-dorsay-pumps/)
+- [2 Die 4: Sergio Rossi Red Patent Booties](https://allwomenstalk.com/2-die-4-sergio-rossi-red-patent-booties/)
 - [4 inch black heels](https://allwomenstalk.com/7-gorgeous-pairs-of-black-heels/)
-- [2 Die 4: Nicholas Kirkwood Fluro Python Lace-up Sa...](https://allwomenstalk.com/2-die-4-nicholas-kirkwood-fluro-python-lace-up-sandals/)
-- [13 Hot Green Fendi Sandals ...](https://shoes.allwomenstalk.com/hot-green-fendi-sandals/)
-- [7 Hot Metallic Alejandro Ingelmo Sandals ...](https://shoes.allwomenstalk.com/hot-metallic-alejandro-ingelmo-sandals/)
+- [13 Hot Green Fendi Sandals](https://shoes.allwomenstalk.com/hot-green-fendi-sandals/)
+- [7 Hot Metallic Alejandro Ingelmo Sandals](https://shoes.allwomenstalk.com/hot-metallic-alejandro-ingelmo-sandals/)
 
 ## Site Information
 

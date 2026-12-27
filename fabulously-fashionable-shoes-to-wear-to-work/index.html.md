@@ -1,12 +1,12 @@
 ---
-title: "7 Fabulously Fashionable Shoes to Wear to Work ..."
-description: "Aldo Gallialan; Circa Joan & David Lucia; Vaneli Siesta; Paul Green Topaz Zipper; Nina Originals Flip"
+title: "7 Fabulously Fashionable Shoes to Wear to Work"
+description: "Finding shoes to wear to work sometimes feels like a bit of a struggle. On the one hand, you don’t want to go so over the top that they are not practical."
 url: "https://shoes.allwomenstalk.com/fabulously-fashionable-shoes-to-wear-to-work/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fabulously Fashionable Shoes to Wear to Work ...
+# 7 Fabulously Fashionable Shoes to Wear to Work
 
 Finding shoes to wear to work sometimes feels like a bit of a struggle. On the one hand, you don’t want to go so over the top that they are not practical. And then there is the struggle to stay fashionable. Fortunately, you can find shoes to wear to work that go in both directions.
 
@@ -56,18 +56,18 @@ When you choose shoes for work, think about the environment you’ll be in. Clea
 
 ## Related Posts
 
+- [7 Best Shoes for Busy Days](https://shoes.allwomenstalk.com/best-shoes-for-busy-days/)
+- [7 Ways to Get Your Feet Ready for Spring Sandals](https://beauty.allwomenstalk.com/ways-to-get-your-feet-ready-for-spring-sandals/)
 - [find the right running shoe](https://running.allwomenstalk.com/tips-for-finding-the-right-running-shoes/)
-- [cute summer shoes](https://shoes.allwomenstalk.com/cute-summer-shoes-youve-just-got-to-see/)
-- [7 Best Shoes for Busy Days ...](https://shoes.allwomenstalk.com/best-shoes-for-busy-days/)
-- [7 Simply Special Shoes for Sightseeing Travelers ....](https://shoes.allwomenstalk.com/simply-special-shoes-for-sightseeing-travelers/)
-- [perfect fall boots](https://fashion.allwomenstalk.com/perfect-pairs-of-fall-boots-to-complete-your-wardrobe/)
+- [11 Gorgeous Shoes for Spring 2014](https://fashion.allwomenstalk.com/gorgeous-shoes-for-spring/)
 - [slides that look like feet](https://shoes.allwomenstalk.com/slide-sandals-to-slip-onto-your-feet-right-now/)
-- [11 Gorgeous Shoes for Spring 2014 ...](https://fashion.allwomenstalk.com/gorgeous-shoes-for-spring/)
-- [7 Ways to Get Your Feet Ready for Spring Sandals ....](https://beauty.allwomenstalk.com/ways-to-get-your-feet-ready-for-spring-sandals/)
-- [7 Super Summery Braided Sandals ...](https://shoes.allwomenstalk.com/super-summery-braided-sandals/)
+- [cute summer shoes](https://shoes.allwomenstalk.com/cute-summer-shoes-youve-just-got-to-see/)
+- [7 Super Summery Braided Sandals](https://shoes.allwomenstalk.com/super-summery-braided-sandals/)
+- [7 Simply Special Shoes for Sightseeing Travelers](https://shoes.allwomenstalk.com/simply-special-shoes-for-sightseeing-travelers/)
 - [how many pairs of socks does the penguin own](https://fashion.allwomenstalk.com/pairs-of-fun-socks-to-make-you-smile/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
-- [7 Fab Shoes with Fringe ...](https://shoes.allwomenstalk.com/fab-shoes-with-fringe/)
+- [perfect fall boots](https://fashion.allwomenstalk.com/perfect-pairs-of-fall-boots-to-complete-your-wardrobe/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [7 Fab Shoes with Fringe](https://shoes.allwomenstalk.com/fab-shoes-with-fringe/)
 
 ## Site Information
 

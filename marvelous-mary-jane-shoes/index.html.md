@@ -1,12 +1,12 @@
 ---
-title: "8 Marvelous Mary Jane Shoes ..."
-description: "Outgoing for It Heel; Strut Your Strength Heel; Stay in Touchable Flat; Lace Platform Mary Janes; Double Strap Mary Janes"
+title: "8 Marvelous Mary Jane Shoes"
+description: "Mary Jane shoes are a marvelous way to add a dose of flair to last year’s ensembles."
 url: "https://shoes.allwomenstalk.com/marvelous-mary-jane-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 Marvelous Mary Jane Shoes ...
+# 8 Marvelous Mary Jane Shoes
 
 Mary Jane shoes are a marvelous way to add a dose of flair to last year’s ensembles. The fashion forward ankle straps will keep your feet in place while glitter, bow, and lace adornments will pack on some serious style! With these eight pretty picks, you’ll look (and feel) like a bona fide fashionista. Are you ready to start strutting in one of these pairs of Mary Jane shoes?
 
@@ -62,18 +62,18 @@ These are eight of the most stylish pairs of Mary Jane shoes on the ‘Net. Do y
 
 ## Related Posts
 
-- [stylish spring sandals](https://shoes.allwomenstalk.com/stylish-sandals-for-spring/)
-- [stretch dr martens boots](https://shoes.allwomenstalk.com/safe-ways-to-stretch-too-small-shoes/)
-- [8 espadrilles](https://shoes.allwomenstalk.com/stylish-espadrilles-for-spring-and-summer/)
-- [silver sparkle shoes](https://shoes.allwomenstalk.com/shiny-and-stylish-silver-shoes/)
-- [date night sandals](https://shoes.allwomenstalk.com/stylish-date-night-flats/)
-- [song new shoes](https://shoes.allwomenstalk.com/songs-about-shoes/)
-- [silver sneaker wedges](https://shoes.allwomenstalk.com/adorable-sneaker-wedges/)
 - [loved shoes](https://celebs.allwomenstalk.com/most-loved-shoes-by-celebrities/)
-- [justfabulous](https://shoes.allwomenstalk.com/cutest-platform-pumps-from-justfabulous/)
+- [silver sneaker wedges](https://shoes.allwomenstalk.com/adorable-sneaker-wedges/)
+- [date night sandals](https://shoes.allwomenstalk.com/stylish-date-night-flats/)
+- [stretch dr martens boots](https://shoes.allwomenstalk.com/safe-ways-to-stretch-too-small-shoes/)
+- [song new shoes](https://shoes.allwomenstalk.com/songs-about-shoes/)
 - [how to make rain boots shiny again](https://shoes.allwomenstalk.com/steps-to-care-for-your-wellies-and-make-them-last/)
-- [8 Fabulous Green Marni High Heels ...](https://shoes.allwomenstalk.com/fabulous-green-marni-high-heels/)
-- [8 Fabulous Brown Michael Kors High Heels ...](https://shoes.allwomenstalk.com/fabulous-brown-michael-kors-high-heels/)
+- [stylish spring sandals](https://shoes.allwomenstalk.com/stylish-sandals-for-spring/)
+- [8 espadrilles](https://shoes.allwomenstalk.com/stylish-espadrilles-for-spring-and-summer/)
+- [justfabulous](https://shoes.allwomenstalk.com/cutest-platform-pumps-from-justfabulous/)
+- [silver sparkle shoes](https://shoes.allwomenstalk.com/shiny-and-stylish-silver-shoes/)
+- [8 Fabulous Green Marni High Heels](https://shoes.allwomenstalk.com/fabulous-green-marni-high-heels/)
+- [8 Fabulous Brown Michael Kors High Heels](https://shoes.allwomenstalk.com/fabulous-brown-michael-kors-high-heels/)
 
 ## Site Information
 

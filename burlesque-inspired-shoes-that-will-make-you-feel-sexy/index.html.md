@@ -1,12 +1,12 @@
 ---
-title: "7 Burlesque Inspired Shoes That Will Make You Feel Sexy ..."
-description: "Charlotte Olympia Sweet Dolly Suede Pumps; Vivienne Westwood for Melissa Red Heart Lady Dragon Heeled Sandals; Karen Millen Crystal Encrusted Heeled Shoes"
+title: "7 Burlesque Inspired Shoes That Will Make You Feel Sexy"
+description: "Burlesque inspired shoes will leave you feeling glamorous, looking glitzy, and oozing style. Most burlesque inspired shoes are larger than life!"
 url: "https://shoes.allwomenstalk.com/burlesque-inspired-shoes-that-will-make-you-feel-sexy/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Burlesque Inspired Shoes That Will Make You Feel Sexy ...
+# 7 Burlesque Inspired Shoes That Will Make You Feel Sexy
 
 Burlesque inspired shoes will leave you feeling glamorous, looking glitzy, and oozing style. Most burlesque inspired shoes are larger than life! This means you need to adjust to tottering around in them carefully. Before you know it, you will be strutting your stuff with more elegance and wiggle than Dita von Teese herself.
 
@@ -56,18 +56,18 @@ Burlesque shoes are always outlandish. They either feature ridiculous heels, OTT
 
 ## Related Posts
 
-- [what shoes say about a woman](https://shoes.allwomenstalk.com/things-your-shoes-say-about-you/)
+- [best shoes for flying an airplane](https://shoes.allwomenstalk.com/of-the-best-shoes-for-flying-and-staying-comfortable/)
 - [tory burch eddie flats](https://shoes.allwomenstalk.com/comfortable-and-stylish-flats-for-spring/)
+- [comfy festival shoes](https://shoes.allwomenstalk.com/comfortable-shoes-for-a-music-festival-that-are-also-stylish/)
+- [what shoes say about a woman](https://shoes.allwomenstalk.com/things-your-shoes-say-about-you/)
+- [is manolo blahnik comfortable](https://shoes.allwomenstalk.com/shoes-for-wide-feet-that-are-comfortable-and-hot/)
 - [most comfy sandals](https://shoes.allwomenstalk.com/fashionable-alternatives-to-heels-for-day-and-night/)
 - [budget footwear](https://shoes.allwomenstalk.com/ways-to-buy-shoes-on-a-budget-and-look-like-youre-wearing-couture/)
-- [best shoes for flying an airplane](https://shoes.allwomenstalk.com/of-the-best-shoes-for-flying-and-staying-comfortable/)
-- [comfy festival shoes](https://shoes.allwomenstalk.com/comfortable-shoes-for-a-music-festival-that-are-also-stylish/)
 - [quirky flat shoes](https://shoes.allwomenstalk.com/eclectic-shoes-to-wear-when-you-are-in-a-quirky-mood/)
 - [women heels types](https://shoes.allwomenstalk.com/different-heel-types-on-womens-shoes/)
-- [is manolo blahnik comfortable](https://shoes.allwomenstalk.com/shoes-for-wide-feet-that-are-comfortable-and-hot/)
 - [shoe.shops](https://shoes.allwomenstalk.com/boutique-shoe-stores-in-london-you-can-visit/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
-- [7 Heeled Sandals ...](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [7 Heeled Sandals](https://shoes.allwomenstalk.com/heeled-sandals/)
 
 ## Site Information
 

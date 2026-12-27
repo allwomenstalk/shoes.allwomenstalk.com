@@ -1,12 +1,12 @@
 ---
-title: "8 Irresistible Shoes by Irregular Choice ..."
-description: "The Eye-Catching Heel; Amadeus Heel; Words Can’t Express Heel; Off to See the Wizard Boot; Storybook Forest Boot"
+title: "8 Irresistible Shoes by Irregular Choice"
+description: "I, like nearly every other woman in the world, love shoes."
 url: "https://shoes.allwomenstalk.com/8-irresistible-shoes-by-irregular-choice/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Irresistible Shoes by Irregular Choice ...
+# 8 Irresistible Shoes by Irregular Choice
 
 I, like nearly every other woman in the world, love shoes. I especially love shoes that are unusual, and love wearing “statement” shoes the way other girls wear statement jewelry. There aren’t many designers that offer shoes that make a statement on their own, so once I find a brand I love, I buy nearly everything in their line, or at least covet the ones I don’t buy. One such brand is Irregular Choice… doesn’t their name imply that their shoes are a bit unusual? Here are 8 irresistible shoes by Irregular Choice.
 
@@ -70,18 +70,18 @@ Any of these amazing shoes would make quite a statement… and that statement wo
 
 ## Related Posts
 
-- [7 Gorgeous Shoes by Chelsea Crew ...](https://shoes.allwomenstalk.com/gorgeous-shoes-by-chelsea-crew/)
-- [romantic instagram couple goals](https://shoes.allwomenstalk.com/8-shoes-that-make-me-drool/)
+- [7 Steps to Walking in Killer Heels](https://shoes.allwomenstalk.com/7-steps-to-walking-in-killer-heels/)
+- [7 Gorgeous Shoes by Chelsea Crew](https://shoes.allwomenstalk.com/gorgeous-shoes-by-chelsea-crew/)
 - [fabshoes](https://shoes.allwomenstalk.com/fab-shoes-with-fringe/)
-- [lucky penny shoes](https://shoes.allwomenstalk.com/pretty-sandals-by-lucky-penny/)
-- [8 Hot High Heels That Make Me Think of Spring ...](https://shoes.allwomenstalk.com/8-hot-high-heels-that-make-me-think-of-spring/)
-- [7 Glitter-Finish Shoes ...](https://shoes.allwomenstalk.com/7-glitter-finish-shoes/)
-- [flatforms shoes](https://shoes.allwomenstalk.com/flatform-shoes/)
+- [8 Hot High Heels That Make Me Think of Spring](https://shoes.allwomenstalk.com/8-hot-high-heels-that-make-me-think-of-spring/)
 - [boots with studs](https://shoes.allwomenstalk.com/8-hottest-studded-boots/)
-- [8 Ankle Strap Shoes ...](https://shoes.allwomenstalk.com/ankle-strap-shoes/)
-- [7 Steps to Walking in Killer Heels ...](https://shoes.allwomenstalk.com/7-steps-to-walking-in-killer-heels/)
-- [8 Gorgeous Shoes by Seychelles ...](https://shoes.allwomenstalk.com/8-gorgeous-shoes-by-seychelles/)
-- [8 Cute Shoes by Born ...](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
+- [flatforms shoes](https://shoes.allwomenstalk.com/flatform-shoes/)
+- [8 Ankle Strap Shoes](https://shoes.allwomenstalk.com/ankle-strap-shoes/)
+- [romantic instagram couple goals](https://shoes.allwomenstalk.com/8-shoes-that-make-me-drool/)
+- [7 Glitter-Finish Shoes](https://shoes.allwomenstalk.com/7-glitter-finish-shoes/)
+- [lucky penny shoes](https://shoes.allwomenstalk.com/pretty-sandals-by-lucky-penny/)
+- [8 Gorgeous Shoes by Seychelles](https://shoes.allwomenstalk.com/8-gorgeous-shoes-by-seychelles/)
+- [8 Cute Shoes by Born](https://shoes.allwomenstalk.com/8-cute-shoes-by-born/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "4 Chic Black Jason Wu Boots and Booties ..."
-description: "#1; #2; #3"
+title: "4 Chic Black Jason Wu Boots and Booties"
+description: "#1 #2 #3"
 url: "https://shoes.allwomenstalk.com/chic-black-jason-wu-boots-and-booties/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 4 Chic Black Jason Wu Boots and Booties ...
+# 4 Chic Black Jason Wu Boots and Booties
 
 ## #1
 
@@ -22,18 +22,18 @@ last_updated: "2026-12-21"
 
 ## Related Posts
 
-- [6 Fabulous Black Arfango Boots and Booties ...](https://shoes.allwomenstalk.com/fabulous-black-arfango-boots-and-booties/)
-- [loreal color riche stylo smoky pearl](https://shoes.allwomenstalk.com/chic-red-roger-vivier-high-heels/)
-- [loreal paris color stylo emerald conquest](https://shoes.allwomenstalk.com/stylish-black-balmain-pump-shoes/)
-- [riche le stylo smoky shadow timeless](https://shoes.allwomenstalk.com/fabulous-red-tabitha-simmons-high-heels/)
+- [6 Fabulous Black Arfango Boots and Booties](https://shoes.allwomenstalk.com/fabulous-black-arfango-boots-and-booties/)
 - [color riche le stylo shadow rose nude](https://shoes.allwomenstalk.com/gorgeous-beige-jerome-c-rousseau-platform-shoes/)
-- [5 Gorgeous Brown Donna Karan Pump Shoes ...](https://shoes.allwomenstalk.com/gorgeous-brown-donna-karan-pump-shoes/)
-- [8 Beautiful Black Fendi Wedges ...](https://shoes.allwomenstalk.com/beautiful-black-fendi-wedges/)
-- [7 Fabulous Metallic Brian Atwood Platform Shoes .....](https://shoes.allwomenstalk.com/fabulous-metallic-brian-atwood-platform-shoes/)
-- [10 Glamorous Beige Stuart Weitzman Sandals ...](https://shoes.allwomenstalk.com/glamorous-beige-stuart-weitzman-sandals/)
-- [14 Fabulous Brown Brian Atwood Platform Shoes ...](https://shoes.allwomenstalk.com/fabulous-brown-brian-atwood-platform-shoes/)
-- [13 Glamorous Black Jason Wu High Heels ...](https://shoes.allwomenstalk.com/glamorous-black-jason-wu-high-heels/)
-- [4 Stylish White Thakoon Boots and Booties ...](https://shoes.allwomenstalk.com/stylish-white-thakoon-boots-and-booties/)
+- [8 Beautiful Black Fendi Wedges](https://shoes.allwomenstalk.com/beautiful-black-fendi-wedges/)
+- [14 Fabulous Brown Brian Atwood Platform Shoes](https://shoes.allwomenstalk.com/fabulous-brown-brian-atwood-platform-shoes/)
+- [7 Fabulous Metallic Brian Atwood Platform Shoes](https://shoes.allwomenstalk.com/fabulous-metallic-brian-atwood-platform-shoes/)
+- [10 Glamorous Beige Stuart Weitzman Sandals](https://shoes.allwomenstalk.com/glamorous-beige-stuart-weitzman-sandals/)
+- [loreal color riche stylo smoky pearl](https://shoes.allwomenstalk.com/chic-red-roger-vivier-high-heels/)
+- [riche le stylo smoky shadow timeless](https://shoes.allwomenstalk.com/fabulous-red-tabitha-simmons-high-heels/)
+- [loreal paris color stylo emerald conquest](https://shoes.allwomenstalk.com/stylish-black-balmain-pump-shoes/)
+- [5 Gorgeous Brown Donna Karan Pump Shoes](https://shoes.allwomenstalk.com/gorgeous-brown-donna-karan-pump-shoes/)
+- [13 Glamorous Black Jason Wu High Heels](https://shoes.allwomenstalk.com/glamorous-black-jason-wu-high-heels/)
+- [4 Stylish White Thakoon Boots and Booties](https://shoes.allwomenstalk.com/stylish-white-thakoon-boots-and-booties/)
 
 ## Site Information
 

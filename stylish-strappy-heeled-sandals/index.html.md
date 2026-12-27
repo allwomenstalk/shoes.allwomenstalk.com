@@ -1,12 +1,12 @@
 ---
-title: "9 Stylish Strappy Heeled Sandals ..."
-description: "Topshop Metallic Heel Sandals; Topshop Super Skinny Sandals; ASOS Stiletto Sandals; See by Chloe Leather Sandals; Topshop Suede Strappy Heeled Sandals"
+title: "9 Stylish Strappy Heeled Sandals"
+description: "Strappy heeled sandals are perfect for working a dressed up look this spring-summer season."
 url: "https://shoes.allwomenstalk.com/stylish-strappy-heeled-sandals/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Stylish Strappy Heeled Sandals ...
+# 9 Stylish Strappy Heeled Sandals
 
 Strappy heeled sandals are perfect for working a dressed up look this spring-summer season. Skinny strapped shoes are right on-trend for now, but thicker straps are still fashionable choices. Basically, there’s a strappy heeled sandal to suit all styles. Get sorted this season with the following stylish strappy heeled sandals.
 
@@ -66,27 +66,27 @@ These pale glitter sandals feature a multitude of crossover straps. They have an
 
 ## 9. Jimmy Choo Mirrored Leather Sandals
 
-_ **Price:** $495.00 at [net-a-porter.com](https://goo.gl/hF9HV0)
+![Jimmy Choo Mirrored Leather Sandals](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/shoes/2012/04/9_jimmy-choo-mirrored-leather-sandals_460x378.jpg)
+
+**Price:** $495.00 at [net-a-porter.com](https://goo.gl/hF9HV0)
 These stylish strappy heeled sandals have a classic slingback design. They have a mid stiletto heel, crossover straps at the toe, and come in a sleek metallic gold finish. This style of shoe is a must-have in any capsule wardrobe and will cater to most, if not all, of your evening looks.
 
 A strappy heeled sandal looks great with a range of outfits. Metallics are great for the evening while neutral finishes are well suited to the day. Which of these strappy heeled sandals do you like best?
 
-Top Image Source: kayture.com_
-
 ## Related Posts
 
-- [dior flower heels](https://shoes.allwomenstalk.com/pretty-high-heel-party-shoes-to-rock/)
-- [womens metallic sandals](https://shoes.allwomenstalk.com/best-metallic-sandals/)
-- [fun floral heels](https://shoes.allwomenstalk.com/gorgeous-floral-patterned-heels-for-spring/)
 - [betsey johnson brigs ballet flat](https://shoes.allwomenstalk.com/pretty-printed-pumps/)
-- [elegant white shoes](https://shoes.allwomenstalk.com/elegant-black-and-white-shoes/)
-- [oxford bootie](https://shoes.allwomenstalk.com/beautiful-oxford-booties/)
-- [sparkly bow flats](https://shoes.allwomenstalk.com/party-perfect-sparkly-ballet-flats/)
-- [unique silver shoes](https://shoes.allwomenstalk.com/sleek-and-stylish-silver-shoes/)
 - [rinowrap](https://shoes.allwomenstalk.com/trendy-oxblood-booties/)
+- [unique silver shoes](https://shoes.allwomenstalk.com/sleek-and-stylish-silver-shoes/)
+- [sparkly bow flats](https://shoes.allwomenstalk.com/party-perfect-sparkly-ballet-flats/)
+- [oxford bootie](https://shoes.allwomenstalk.com/beautiful-oxford-booties/)
+- [dior flower heels](https://shoes.allwomenstalk.com/pretty-high-heel-party-shoes-to-rock/)
 - [capelta](https://shoes.allwomenstalk.com/daring-black-gladiator-boots/)
-- [9 Cute Flip-Flops ...](https://shoes.allwomenstalk.com/cute-flip-flops/)
-- [7 Heeled Sandals ...](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [fun floral heels](https://shoes.allwomenstalk.com/gorgeous-floral-patterned-heels-for-spring/)
+- [elegant white shoes](https://shoes.allwomenstalk.com/elegant-black-and-white-shoes/)
+- [womens metallic sandals](https://shoes.allwomenstalk.com/best-metallic-sandals/)
+- [9 Cute Flip-Flops](https://shoes.allwomenstalk.com/cute-flip-flops/)
+- [7 Heeled Sandals](https://shoes.allwomenstalk.com/heeled-sandals/)
 
 ## Site Information
 

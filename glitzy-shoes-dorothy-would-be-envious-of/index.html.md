@@ -1,12 +1,12 @@
 ---
-title: "Glitzy Shoes Dorothy Would Be Envious of ..."
-description: "Faith Levin Blue Glitter Heeled Sandals; Badgley Mischka Serra Evening Pumps; Joanie by Madison; ASOS ATLANTIS 60's Ankle Boots; Maryssa by Madison"
+title: "Glitzy Shoes Dorothy Would Be Envious of"
+description: "How can you expect your feet to be ready to dance the night away in party season unless you dress them up in sparkles and glitter?"
 url: "https://shoes.allwomenstalk.com/glitzy-shoes-dorothy-would-be-envious-of/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# Glitzy Shoes Dorothy Would Be Envious of ...
+# Glitzy Shoes Dorothy Would Be Envious of
 
 How can you expect your feet to be ready to dance the night away in party season unless you dress them up in sparkles and glitter? Here’s my pick of glitzy shoes that are a real treat for your feet and will get your toes-a-tapping.
 
@@ -128,18 +128,18 @@ Which have you got your eye on?
 
 ## Related Posts
 
-- [beau monde rehab](https://shoes.allwomenstalk.com/gorgeous-flats-for-girls-who-dont-like-heels/)
 - [boots for short dresses](https://fashion.allwomenstalk.com/how-short-girls-can-get-away-with-wearing-knee-high-boots/)
-- [shoes every woman should own](https://shoes.allwomenstalk.com/the-rules-of-shoes-every-woman-should-live-by/)
-- [how to wear strappy heels without pain](https://shoes.allwomenstalk.com/tips-for-wearing-sexy-heels-all-day-long-without-suffering/)
-- [show your toes](https://shoes.allwomenstalk.com/show-off-your-toes-with-these-springtime-sandals/)
-- [big feet beauty](https://shoes.allwomenstalk.com/beauties-with-big-feet-should-buy-these-stylish-shoes/)
 - [i don't wear heels](https://shoes.allwomenstalk.com/you-dont-have-to-wear-heels-if-youre-short/)
 - [ankle tattoo women](https://beauty.allwomenstalk.com/adorable-foot-tattoos-that-are-easy-to-cover/)
-- [best strappy sandals](https://shoes.allwomenstalk.com/strappy-summer-sandals-that-are-super-comfy/)
+- [shoes every woman should own](https://shoes.allwomenstalk.com/the-rules-of-shoes-every-woman-should-live-by/)
+- [show your toes](https://shoes.allwomenstalk.com/show-off-your-toes-with-these-springtime-sandals/)
+- [how to wear strappy heels without pain](https://shoes.allwomenstalk.com/tips-for-wearing-sexy-heels-all-day-long-without-suffering/)
 - [genius shoes](https://shoes.allwomenstalk.com/how-to-help-your-white-sneakers-stay-white/)
-- [20 Stylish Metallic Diane Von Furstenberg High Hee...](https://shoes.allwomenstalk.com/stylish-metallic-diane-von-furstenberg-high-heels/)
-- [7 Glamorous Green Stuart Weitzman High Heels ...](https://shoes.allwomenstalk.com/glamorous-green-stuart-weitzman-high-heels/)
+- [beau monde rehab](https://shoes.allwomenstalk.com/gorgeous-flats-for-girls-who-dont-like-heels/)
+- [best strappy sandals](https://shoes.allwomenstalk.com/strappy-summer-sandals-that-are-super-comfy/)
+- [big feet beauty](https://shoes.allwomenstalk.com/beauties-with-big-feet-should-buy-these-stylish-shoes/)
+- [20 Stylish Metallic Diane Von Furstenberg High Heels](https://shoes.allwomenstalk.com/stylish-metallic-diane-von-furstenberg-high-heels/)
+- [7 Glamorous Green Stuart Weitzman High Heels](https://shoes.allwomenstalk.com/glamorous-green-stuart-weitzman-high-heels/)
 
 ## Site Information
 

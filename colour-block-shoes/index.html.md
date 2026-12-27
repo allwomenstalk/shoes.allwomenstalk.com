@@ -1,12 +1,12 @@
 ---
-title: "7 Colour Block Shoes ..."
-description: "Topshop Sizzle Pink Suede Colour Block Platform Sandals; ASOS Heist Bow Platform High Sandals; Sonia by Sonia Rykiel Dulchinee Strappy Wedge Sandals"
+title: "7 Colour Block Shoes"
+description: "Try working the colour blocking trend with a pair of multicoloured shoes."
 url: "https://shoes.allwomenstalk.com/colour-block-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Colour Block Shoes ...
+# 7 Colour Block Shoes
 
 Try working the colour blocking trend with a pair of multicoloured shoes. Summer is a time to experiment with colour and be a bit frivolous when it comes to dressing. If you usually wear fairly neutral outfits, then colourful shoes are a great way of livening them up. Put your most colourful foot forward in these colour block shoes.
 
@@ -62,17 +62,17 @@ Some designs may seem a bit more out-of-the-ordinary than your everyday shoe. If
 ## Related Posts
 
 - [beach sandals](https://shoes.allwomenstalk.com/beautiful-beach-sandals/)
-- [8 Tips to Buying Your Perfect Boots ...](https://shoes.allwomenstalk.com/8-tips-to-buying-your-perfect-boots/)
-- [8 Perfect Shoes in Nude ...](https://shoes.allwomenstalk.com/8-perfect-shoes-in-nude/)
-- [how to buy shoes](https://shoes.allwomenstalk.com/wonderfully-clever-tips-on-how-to-buy-shoes-online/)
-- [6 Hot Metallic versus Platform Shoes ...](https://shoes.allwomenstalk.com/hot-metallic-versus-platform-shoes/)
-- [8 Fashion Sneakers for Every Day ...](https://shoes.allwomenstalk.com/fashion-sneakers-for-every-day/)
+- [8 Tips to Buying Your Perfect Boots](https://shoes.allwomenstalk.com/8-tips-to-buying-your-perfect-boots/)
+- [8 High-Shine Metallic Shoes to Glam up That Dress](https://shoes.allwomenstalk.com/high-shine-metallic-shoes-to-glam-up-that-dress/)
 - [lacoste bateau](https://shoes.allwomenstalk.com/new-deck-shoes/)
-- [8 High-Shine Metallic Shoes to Glam up That Dress ...](https://shoes.allwomenstalk.com/high-shine-metallic-shoes-to-glam-up-that-dress/)
-- [7 Stylish Patent Boots ...](https://shoes.allwomenstalk.com/stylish-patent-boots/)
+- [7 Stylish Patent Boots](https://shoes.allwomenstalk.com/stylish-patent-boots/)
+- [how to buy shoes](https://shoes.allwomenstalk.com/wonderfully-clever-tips-on-how-to-buy-shoes-online/)
+- [6 Hot Metallic versus Platform Shoes](https://shoes.allwomenstalk.com/hot-metallic-versus-platform-shoes/)
 - [sonoma lavender loafers](https://shoes.allwomenstalk.com/stylish-house-slippers/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
-- [7 Bow-Detail Shoes ...](https://shoes.allwomenstalk.com/7-bow-detail-shoes/)
+- [8 Fashion Sneakers for Every Day](https://shoes.allwomenstalk.com/fashion-sneakers-for-every-day/)
+- [8 Perfect Shoes in Nude](https://shoes.allwomenstalk.com/8-perfect-shoes-in-nude/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [7 Bow-Detail Shoes](https://shoes.allwomenstalk.com/7-bow-detail-shoes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Glamorous White DKNY Platform Shoes ..."
-description: "#1; #2; #4; #5"
+title: "5 Glamorous White DKNY Platform Shoes"
+description: "#1 #2 #4 #5"
 url: "https://shoes.allwomenstalk.com/glamorous-white-dkny-platform-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 5 Glamorous White DKNY Platform Shoes ...
+# 5 Glamorous White DKNY Platform Shoes
 
 ## #1
 
@@ -26,18 +26,18 @@ last_updated: "2026-12-21"
 
 ## Related Posts
 
-- [11 Hot White Diane Von Furstenberg Platform Shoes ...](https://shoes.allwomenstalk.com/hot-white-diane-von-furstenberg-platform-shoes/)
-- [6 Fabulous Black Jason Wu Pump Shoes ...](https://shoes.allwomenstalk.com/fabulous-black-jason-wu-pump-shoes/)
-- [8 Fabulous White Donna Karan Platform Shoes ...](https://shoes.allwomenstalk.com/fabulous-white-donna-karan-platform-shoes/)
-- [10 Fabulous Beige Oscar De La Renta Sandals ...](https://shoes.allwomenstalk.com/fabulous-beige-oscar-de-la-renta-sandals/)
-- [24 Glamorous Black Brian Atwood Sandals ...](https://shoes.allwomenstalk.com/glamorous-black-brian-atwood-sandals/)
+- [11 Hot White Diane Von Furstenberg Platform Shoes](https://shoes.allwomenstalk.com/hot-white-diane-von-furstenberg-platform-shoes/)
+- [8 Fabulous White Donna Karan Platform Shoes](https://shoes.allwomenstalk.com/fabulous-white-donna-karan-platform-shoes/)
 - [loreal color riche stylo shadow emerald conquest](https://shoes.allwomenstalk.com/chic-red-arfango-high-heels/)
-- [4 Gorgeous Beige Gianvito Rossi Sandals ...](https://shoes.allwomenstalk.com/gorgeous-beige-gianvito-rossi-sandals/)
-- [7 Fabulous Black Christian Louboutin Pump Shoes .....](https://shoes.allwomenstalk.com/fabulous-black-christian-louboutin-pump-shoes/)
+- [4 Gorgeous Beige Gianvito Rossi Sandals](https://shoes.allwomenstalk.com/gorgeous-beige-gianvito-rossi-sandals/)
 - [nina ricci heels](https://shoes.allwomenstalk.com/hot-red-nina-ricci-high-heels/)
-- [loreal paris color riche stylo smoky shadow avant ...](https://shoes.allwomenstalk.com/hot-red-viktor-rolf-high-heels/)
-- [5 Fabulous Beige DKNY High Heels ...](https://shoes.allwomenstalk.com/fabulous-beige-dkny-high-heels/)
-- [4 Glamorous Blue DKNY Sandals ...](https://shoes.allwomenstalk.com/glamorous-blue-dkny-sandals/)
+- [10 Fabulous Beige Oscar De La Renta Sandals](https://shoes.allwomenstalk.com/fabulous-beige-oscar-de-la-renta-sandals/)
+- [loreal paris color riche stylo smoky shadow avant garde azure](https://shoes.allwomenstalk.com/hot-red-viktor-rolf-high-heels/)
+- [24 Glamorous Black Brian Atwood Sandals](https://shoes.allwomenstalk.com/glamorous-black-brian-atwood-sandals/)
+- [7 Fabulous Black Christian Louboutin Pump Shoes](https://shoes.allwomenstalk.com/fabulous-black-christian-louboutin-pump-shoes/)
+- [6 Fabulous Black Jason Wu Pump Shoes](https://shoes.allwomenstalk.com/fabulous-black-jason-wu-pump-shoes/)
+- [5 Fabulous Beige DKNY High Heels](https://shoes.allwomenstalk.com/fabulous-beige-dkny-high-heels/)
+- [4 Glamorous Blue DKNY Sandals](https://shoes.allwomenstalk.com/glamorous-blue-dkny-sandals/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "4 Fabulous Purple Christian Dior High Heels ..."
-description: "#1; #2; #3; #4"
+title: "4 Fabulous Purple Christian Dior High Heels"
+description: "#1 #2 #3 #4"
 url: "https://shoes.allwomenstalk.com/fabulous-purple-christian-dior-high-heels/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2011-06-07"
 ---
 
-# 4 Fabulous Purple Christian Dior High Heels ...
+# 4 Fabulous Purple Christian Dior High Heels
 
 ## #1
 
@@ -27,17 +27,17 @@ last_updated: "2026-12-21"
 ## Related Posts
 
 - [loreal paris color le stylo smoky shadow garnet](https://shoes.allwomenstalk.com/chic-beige-aperlai-sandals/)
-- [tila shoes](https://shoes.allwomenstalk.com/hot-brown-tila-march-platform-shoes/)
-- [8 Fabulous Black Jean-Michel Cazabat Platform Shoe...](https://shoes.allwomenstalk.com/fabulous-black-jean-michel-cazabat-platform-shoes/)
-- [6 Chic Metallic Marni Platform Shoes ...](https://shoes.allwomenstalk.com/chic-metallic-marni-platform-shoes/)
-- [21 Glamorous Black Diego Dolcini Sandals ...](https://shoes.allwomenstalk.com/glamorous-black-diego-dolcini-sandals/)
-- [loreal paris color riche le stylo shadow blinged b...](https://shoes.allwomenstalk.com/gorgeous-black-alexander-wang-platform-shoes/)
-- [17 Glamorous Black Raphael Young Boots and Booties...](https://shoes.allwomenstalk.com/glamorous-black-raphael-young-boots-and-booties/)
-- [4 Stylish White Prada Pump Shoes ...](https://shoes.allwomenstalk.com/stylish-white-prada-pump-shoes/)
-- [4 Fabulous Black Rag & Bone Wedges ...](https://shoes.allwomenstalk.com/fabulous-black-rag-bone-wedges/)
+- [21 Glamorous Black Diego Dolcini Sandals](https://shoes.allwomenstalk.com/glamorous-black-diego-dolcini-sandals/)
 - [stylo shadow emerald conquest](https://shoes.allwomenstalk.com/stylish-black-nina-ricci-pump-shoes/)
-- [5 Chic Metallic Christian Louboutin High Heels ...](https://shoes.allwomenstalk.com/chic-metallic-christian-louboutin-high-heels/)
-- [6 Beautiful Green Givenchy High Heels ...](https://shoes.allwomenstalk.com/beautiful-green-givenchy-high-heels/)
+- [4 Stylish White Prada Pump Shoes](https://shoes.allwomenstalk.com/stylish-white-prada-pump-shoes/)
+- [17 Glamorous Black Raphael Young Boots and Booties](https://shoes.allwomenstalk.com/glamorous-black-raphael-young-boots-and-booties/)
+- [loreal paris color riche le stylo shadow blinged brilliant](https://shoes.allwomenstalk.com/gorgeous-black-alexander-wang-platform-shoes/)
+- [4 Fabulous Black Rag & Bone Wedges](https://shoes.allwomenstalk.com/fabulous-black-rag-bone-wedges/)
+- [8 Fabulous Black Jean-Michel Cazabat Platform Shoes](https://shoes.allwomenstalk.com/fabulous-black-jean-michel-cazabat-platform-shoes/)
+- [tila shoes](https://shoes.allwomenstalk.com/hot-brown-tila-march-platform-shoes/)
+- [6 Chic Metallic Marni Platform Shoes](https://shoes.allwomenstalk.com/chic-metallic-marni-platform-shoes/)
+- [5 Chic Metallic Christian Louboutin High Heels](https://shoes.allwomenstalk.com/chic-metallic-christian-louboutin-high-heels/)
+- [6 Beautiful Green Givenchy High Heels](https://shoes.allwomenstalk.com/beautiful-green-givenchy-high-heels/)
 
 ## Site Information
 

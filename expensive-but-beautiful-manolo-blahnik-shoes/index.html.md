@@ -1,12 +1,12 @@
 ---
-title: "7 Expensive but Beautiful Manolo Blahnik Shoes ..."
-description: "Bila Double-Band Patent Sandal; Baskegrod Open-Toe Grommet Suede Ankle Boot; Snakeskin Ronda Jeweled Sandals; Rigata Bicolor Strappy Stretch Sandal"
+title: "7 Expensive but Beautiful Manolo Blahnik Shoes"
+description: "Sarah Jessica Parker’s character Carrie Bradshaw, on “Sex and the City,” and her love affair with Manolo Blahnik shoes, made this brand a household name."
 url: "https://shoes.allwomenstalk.com/expensive-but-beautiful-manolo-blahnik-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Expensive but Beautiful Manolo Blahnik Shoes ...
+# 7 Expensive but Beautiful Manolo Blahnik Shoes
 
 Sarah Jessica Parker’s character Carrie Bradshaw, on “Sex and the City,” and her love affair with Manolo Blahnik shoes, made this brand a household name. Does it mean she gets a lifetime of shoes on the house? I heard 30% off, but who knows? It’s not as if Manolo Blahnik shoes weren’t selling pre-Carrie Bradshaw’s input, but none of us would probably have ever heard of him. See if there’s a pair here that inspires you to part with rent money.
 
@@ -56,18 +56,18 @@ Are you more a Louboutin or Jimmy Choo kind of girl, or would having a pair of M
 
 ## Related Posts
 
-- [2 Die 4: Sergio Rossi Suede Boots](https://allwomenstalk.com/2-die-4-sergio-rossi-suede-boots/)
-- [2 Die 4: Sergio Rossi Red Patent Booties ...](https://allwomenstalk.com/2-die-4-sergio-rossi-red-patent-booties/)
-- [8 Marvelous LBHs (Little Black Heels) ...](https://allwomenstalk.com/8-marvelous-lbhs-little-black-heels/)
-- [minnie slang](https://shoes.allwomenstalk.com/stunning-shoes-by-milly-j-designer-extraordinaire/)
 - [stuart weitzman bridal](https://shoes.allwomenstalk.com/elegant-bridal-and-evening-shoes-from-stuart-weitzman/)
-- [2 Die 4: Nicholas Kirkwood Fluro Python Lace-up Sa...](https://allwomenstalk.com/2-die-4-nicholas-kirkwood-fluro-python-lace-up-sandals/)
-- [4 inch black heels](https://allwomenstalk.com/7-gorgeous-pairs-of-black-heels/)
-- [8 Pretty Mary Jane Flats ...](https://allwomenstalk.com/pretty-mary-jane-flats/)
+- [minnie slang](https://shoes.allwomenstalk.com/stunning-shoes-by-milly-j-designer-extraordinaire/)
 - [Lauren Ralph Lauren Jayel Pump](https://allwomenstalk.com/lauren-ralph-lauren-jayel-pump/)
-- [9 Gorgeous T-Strap Shoes ...](https://allwomenstalk.com/9-gorgeous-t-strap-shoes/)
-- [7 Glamorous Green Stuart Weitzman High Heels ...](https://shoes.allwomenstalk.com/glamorous-green-stuart-weitzman-high-heels/)
-- [4 Glamorous Fuchsia Manolo Blahnik High Heels ...](https://shoes.allwomenstalk.com/glamorous-fuchsia-manolo-blahnik-high-heels/)
+- [2 Die 4: Nicholas Kirkwood Fluro Python Lace-up Sandals](https://allwomenstalk.com/2-die-4-nicholas-kirkwood-fluro-python-lace-up-sandals/)
+- [2 Die 4: Sergio Rossi Suede Boots](https://allwomenstalk.com/2-die-4-sergio-rossi-suede-boots/)
+- [2 Die 4: Sergio Rossi Red Patent Booties](https://allwomenstalk.com/2-die-4-sergio-rossi-red-patent-booties/)
+- [4 inch black heels](https://allwomenstalk.com/7-gorgeous-pairs-of-black-heels/)
+- [9 Gorgeous T-Strap Shoes](https://allwomenstalk.com/9-gorgeous-t-strap-shoes/)
+- [8 Marvelous LBHs (Little Black Heels)](https://allwomenstalk.com/8-marvelous-lbhs-little-black-heels/)
+- [8 Pretty Mary Jane Flats](https://allwomenstalk.com/pretty-mary-jane-flats/)
+- [7 Glamorous Green Stuart Weitzman High Heels](https://shoes.allwomenstalk.com/glamorous-green-stuart-weitzman-high-heels/)
+- [4 Glamorous Fuchsia Manolo Blahnik High Heels](https://shoes.allwomenstalk.com/glamorous-fuchsia-manolo-blahnik-high-heels/)
 
 ## Site Information
 

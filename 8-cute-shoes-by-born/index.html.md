@@ -1,12 +1,12 @@
 ---
-title: "8 Cute Shoes by Born ..."
-description: "Born Jewell; Born Adele; Born Stowaway; Born Vair; Born Kinney"
+title: "8 Cute Shoes by Born"
+description: "Let’s face it, girls. We want shoes that are as comfortable as the ones our grandmother wears, only with a lot more style (no offense, Grams)."
 url: "https://shoes.allwomenstalk.com/8-cute-shoes-by-born/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Cute Shoes by Born ...
+# 8 Cute Shoes by Born
 
 Let’s face it, girls. We want shoes that are as comfortable as the ones our grandmother wears, only with a lot more style (no offense, Grams). Aside from adding new slip-in orthotics to your platform pumps every two weeks, what can you do to get the comfort without sacrificing your style? I can help! I’ve recently discovered the joy of Born shoes… they’re supremely comfortable and still incredibly cute! Here are 8 cute shoes by Born…
 
@@ -68,18 +68,18 @@ With so many chic styles, you’ll forget these shoes are actually supposed to b
 
 ## Related Posts
 
-- [slip fashion boots meaning](https://shoes.allwomenstalk.com/stylish-slip-on-boots-to-try-on/)
 - [loafers preppy](https://shoes.allwomenstalk.com/preppy-loafers/)
-- [adult t bar shoes](https://shoes.allwomenstalk.com/trendy-t-bar-shoes-a-fashionista-cant-do-without/)
-- [spine heels](https://shoes.allwomenstalk.com/daring-shoe-designs/)
-- [summer shoes flats](https://shoes.allwomenstalk.com/cute-summer-flat-shoes-youll-love/)
-- [do black boots go with everything](https://shoes.allwomenstalk.com/sexy-knee-high-boots-that-go-with-everything/)
 - [studded shoes flats](https://shoes.allwomenstalk.com/studded-flat-shoes/)
-- [stripe shoes](https://shoes.allwomenstalk.com/striped-shoes/)
+- [8 Adorably Lovely Shoes to Wear with Skinny Jeans](https://shoes.allwomenstalk.com/adorably-lovely-shoes-to-wear-with-skinny-jeans/)
+- [adult t bar shoes](https://shoes.allwomenstalk.com/trendy-t-bar-shoes-a-fashionista-cant-do-without/)
+- [summer shoes flats](https://shoes.allwomenstalk.com/cute-summer-flat-shoes-youll-love/)
+- [spine heels](https://shoes.allwomenstalk.com/daring-shoe-designs/)
+- [slip fashion boots meaning](https://shoes.allwomenstalk.com/stylish-slip-on-boots-to-try-on/)
 - [wooden soled shoes](https://shoes.allwomenstalk.com/wonderful-wood-soled-shoes/)
-- [8 Adorably Lovely Shoes to Wear with Skinny Jeans ...](https://shoes.allwomenstalk.com/adorably-lovely-shoes-to-wear-with-skinny-jeans/)
-- [8 Gorgeous Shoes by Seychelles ...](https://shoes.allwomenstalk.com/8-gorgeous-shoes-by-seychelles/)
-- [7 Cute Shoes by Poetic License ...](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
+- [do black boots go with everything](https://shoes.allwomenstalk.com/sexy-knee-high-boots-that-go-with-everything/)
+- [stripe shoes](https://shoes.allwomenstalk.com/striped-shoes/)
+- [8 Gorgeous Shoes by Seychelles](https://shoes.allwomenstalk.com/8-gorgeous-shoes-by-seychelles/)
+- [7 Cute Shoes by Poetic License](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
 
 ## Site Information
 

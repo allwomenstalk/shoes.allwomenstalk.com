@@ -1,12 +1,12 @@
 ---
-title: "7 Fabulous Designer Shoe Collaborations ..."
-description: "Milly X Sperry; Dannijo X Matt Bernson; Coach X Frye; Christian Siriano X Payless; Marimekko X Converse"
+title: "7 Fabulous Designer Shoe Collaborations"
+description: "With the seemingly endless footwear options out there, designer shoe collaborations keep things interesting."
 url: "https://shoes.allwomenstalk.com/fabulous-designer-shoe-collaborations/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Fabulous Designer Shoe Collaborations ...
+# 7 Fabulous Designer Shoe Collaborations
 
 With the seemingly endless footwear options out there, designer shoe collaborations keep things interesting. When your favorite designers team up with established brands, shoe lovers everywhere score big. These 7 cool collaborations have us reaching for our credit cards!
 
@@ -40,22 +40,20 @@ Earlier this year, I caught wind of television host Robert Verdi’s one-of-a-ki
 
 These are 7 designer shoe collaborations my feet adore. Which ones are your faves? Do you have any of your own picks to add?
 
-Top Image Source: _blog.chron.com_
-
 ## Related Posts
 
-- [shoes for college student](https://shoes.allwomenstalk.com/comfy-shoes-for-college-students/)
-- [black little mermaid shoes](https://shoes.allwomenstalk.com/little-mermaid-inspired-shoes/)
-- [popular shoes for girls](https://shoes.allwomenstalk.com/best-workout-shoes-for-teenage-girls/)
-- [shoes for new year's eve](https://shoes.allwomenstalk.com/sparkling-new-years-eve-shoes/)
-- [winter trend shoes](https://shoes.allwomenstalk.com/shoe-trends-to-take-note-of-this-winter/)
 - [large size womens dress shoes](https://fashion.allwomenstalk.com/gorgeous-shoes-for-plus-size-ladies/)
-- [how to clean dolce and gabbana shoes](https://shoes.allwomenstalk.com/care-tips-for-high-end-designer-shoes/)
-- [neon flats](https://shoes.allwomenstalk.com/funky-neon-flats/)
-- [high heels tips](https://shoes.allwomenstalk.com/superb-tips-on-wearing-high-heels/)
 - [board names on pinterest](https://shoes.allwomenstalk.com/best-pinterest-shoe-boards/)
-- [7 Cute Shoes by Poetic License ...](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [winter trend shoes](https://shoes.allwomenstalk.com/shoe-trends-to-take-note-of-this-winter/)
+- [shoes for college student](https://shoes.allwomenstalk.com/comfy-shoes-for-college-students/)
+- [popular shoes for girls](https://shoes.allwomenstalk.com/best-workout-shoes-for-teenage-girls/)
+- [how to clean dolce and gabbana shoes](https://shoes.allwomenstalk.com/care-tips-for-high-end-designer-shoes/)
+- [high heels tips](https://shoes.allwomenstalk.com/superb-tips-on-wearing-high-heels/)
+- [shoes for new year's eve](https://shoes.allwomenstalk.com/sparkling-new-years-eve-shoes/)
+- [neon flats](https://shoes.allwomenstalk.com/funky-neon-flats/)
+- [black little mermaid shoes](https://shoes.allwomenstalk.com/little-mermaid-inspired-shoes/)
+- [7 Cute Shoes by Poetic License](https://shoes.allwomenstalk.com/7-cute-shoes-by-poetic-license/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
 
 ## Site Information
 

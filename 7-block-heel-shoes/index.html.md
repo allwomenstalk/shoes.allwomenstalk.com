@@ -1,12 +1,12 @@
 ---
-title: "7 Block Heel Shoes ..."
-description: "Sigerson Morrison Asymmetric Cut out Suede Sandals; Carvela Annie Platform Block Heeled Sandal; Topshop Seventy Black Suede Cut out Front Block Heel Shoes"
+title: "7 Block Heel Shoes"
+description: "Chunky, square heels are becoming more prominent on the shoe scene."
 url: "https://shoes.allwomenstalk.com/7-block-heel-shoes/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Block Heel Shoes ...
+# 7 Block Heel Shoes
 
 Chunky, square heels are becoming more prominent on the shoe scene. Called block heels, they can be found on a range of shoes from platform heels to ballet pumps. They could be described as being the polar opposite to the stiletto heel. The block heeled look is modern, fresh, and directional. Below are a few block heel shoes to take inspiration from.
 
@@ -63,18 +63,18 @@ As you can see, block heel shoes take the form of all shapes and sizes. Will you
 
 ## Related Posts
 
-- [ld tuttle shoes](https://shoes.allwomenstalk.com/stylishly-slouchy-boots/)
-- [fall shoe trends](https://allwomenstalk.com/fall-shoe-trends/)
-- [trendy black flat shoes](https://shoes.allwomenstalk.com/fashionable-black-flat-shoes-for-every-day/)
-- [The Devil Wears Aerosoles](https://allwomenstalk.com/the-devil-wears-aerosoles/)
-- ["Foot Care for Women and Children" ...](https://vityle.com/foot-care-for-women-and-children/)
-- [8 Animal Print Shoes You'll Love ...](https://shoes.allwomenstalk.com/animal-print-shoes-youll-love/)
-- [used designer shoes to invest in](https://shoes.allwomenstalk.com/classic-designer-shoes-to-invest-into/)
 - [most comfortable designer shoes](https://shoes.allwomenstalk.com/designer-shoes-that-are-hot-this-season/)
+- [8 Animal Print Shoes You'll Love](https://shoes.allwomenstalk.com/animal-print-shoes-youll-love/)
+- [trendy black flat shoes](https://shoes.allwomenstalk.com/fashionable-black-flat-shoes-for-every-day/)
+- [ld tuttle shoes](https://shoes.allwomenstalk.com/stylishly-slouchy-boots/)
 - [pull on biker boots](https://shoes.allwomenstalk.com/biker-style-boots/)
+- [used designer shoes to invest in](https://shoes.allwomenstalk.com/classic-designer-shoes-to-invest-into/)
+- ["Foot Care for Women and Children"](https://vityle.com/foot-care-for-women-and-children/)
+- [fall shoe trends](https://allwomenstalk.com/fall-shoe-trends/)
+- [The Devil Wears Aerosoles](https://allwomenstalk.com/the-devil-wears-aerosoles/)
 - [Shoe Year Wishes](https://allwomenstalk.com/shoe-year-wishes/)
-- [7 Hot Black Bally High Heels ...](https://shoes.allwomenstalk.com/hot-black-bally-high-heels/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [7 Hot Black Bally High Heels](https://shoes.allwomenstalk.com/hot-black-bally-high-heels/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
 
 ## Site Information
 

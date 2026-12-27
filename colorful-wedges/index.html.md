@@ -1,12 +1,12 @@
 ---
-title: "7 Colorful Wedges ..."
-description: "Color Odyssey Wedge; Red Carpet Roll out Wedge; Secluded Island Sandal; Pink Balloon Wedge; Style Squared Wedge"
+title: "7 Colorful Wedges"
+description: "Wedges are THE shoe of the moment, popping up all over the catwalk and in all of my favorite shops."
 url: "https://shoes.allwomenstalk.com/colorful-wedges/"
 category: "shoes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Colorful Wedges ...
+# 7 Colorful Wedges
 
 Wedges are THE shoe of the moment, popping up all over the catwalk and in all of my favorite shops. But I have noticed a disturbing wedge trend: they’re all black or brown! So I’m on a mission to add color to my summer shoe collection… who’s with me? Here are a few colorful wedges to get us started!
 
@@ -63,18 +63,18 @@ With so many colorful wedges to choose from, there’s no need to wear those bor
 
 ## Related Posts
 
+- [7 Heeled Sandals](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [7 Things to Consider when Choosing Shoes](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
 - [how to soften the back of new trainers](https://shoes.allwomenstalk.com/7-easy-tricks-for-breaking-in-your-new-shoes/)
-- [7 Heeled Sandals ...](https://shoes.allwomenstalk.com/heeled-sandals/)
+- [are shoes accessories](https://shoes.allwomenstalk.com/7-must-have-shoe-accessories/)
+- [stylish boot](https://shoes.allwomenstalk.com/stylish-ankle-boots/)
+- [boots with a buckle](https://shoes.allwomenstalk.com/7-buckle-boots/)
+- [8 Perfect Bridal Flats](https://shoes.allwomenstalk.com/8-perfect-bridal-flats/)
+- [8 Stylish Suede Shoes](https://shoes.allwomenstalk.com/8-stylish-suede-shoes/)
 - [hot cakes shoes website](https://shoes.allwomenstalk.com/7-cute-shoes-by-chinese-laundry/)
 - [levity](https://shoes.allwomenstalk.com/8-gorgeous-new-shoes-by-levity/)
-- [7 Things to Consider when Choosing Shoes ...](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
-- [are shoes accessories](https://shoes.allwomenstalk.com/7-must-have-shoe-accessories/)
-- [8 Stylish Suede Shoes ...](https://shoes.allwomenstalk.com/8-stylish-suede-shoes/)
-- [stylish boot](https://shoes.allwomenstalk.com/stylish-ankle-boots/)
-- [8 Perfect Bridal Flats ...](https://shoes.allwomenstalk.com/8-perfect-bridal-flats/)
-- [boots with a buckle](https://shoes.allwomenstalk.com/7-buckle-boots/)
-- [7 New Wedges I Love ...](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
-- [7 Stylish Sneakers ...](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
+- [7 New Wedges I Love](https://shoes.allwomenstalk.com/7-new-wedges-i-love/)
+- [7 Stylish Sneakers](https://shoes.allwomenstalk.com/7-stylish-sneakers/)
 
 ## Site Information
 
